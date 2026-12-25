@@ -1,23 +1,23 @@
 {
   "target_date": "2026-12-26",
-  "updated_at": "2026-12-26T00:37:51+09:00",
-  "count": 36,
+  "updated_at": "2026-12-26T04:24:59+09:00",
+  "count": 76,
   "articles": [
     {
-      "id": "6be39b1ccd5a3616",
-      "title": "“디지털 먹통에 대비하라”… 다시 뜨는 종이 지도·라디오·열쇠",
-      "source": "chosun.com",
-      "source_domain": "chosun.com",
-      "published_at": "2026-12-26T00:37:00+09:00",
+      "id": "7efcfc508a32fd58",
+      "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위...",
+      "source": "voakorea.com",
+      "source_domain": "voakorea.com",
+      "published_at": "2026-12-26T04:07:00+09:00",
       "published_date": "2026-12-26",
-      "collected_at": "2026-12-26T00:37:09+09:00",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/26/U6QWL5H5MFGENJEU5VR56E5FOA",
-      "naver_link": "https://n.news.naver.com/mnews/article/023/0004017624?sid=105",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.voakorea.com/a/us-trump-si-chips/8240120.html",
+      "naver_link": "https://www.voakorea.com/a/us-trump-si-chips/8240120.html",
       "origin": "naver_news_api",
       "matched_keywords": [
-        "금융 AI"
+        "AI 활용"
       ],
-      "description": "인공지능(AI)으로 고도화하는 사이버 공격이나 대규모 정전 등 디지털 인프라 마비에 대비해 아날로그... 티프 매클럼 캐나다 중앙은행 총재는 지난 15일 사이버 공격에 따른 금융 전산망 장애에 대비해 현금 확보를...",
+      "description": "도널드 트럼프 미국 대통령은 중국의 미국산 첨단 인공지능(AI) 반도체 접근을 제한하는 초당적 법안에... 트럼프 대통령은 또 법안이 허용하는 대통령의 재량권을 활용해 어떤 반도체의 판매를 허용할지 결정할...",
       "pre_score": 14,
       "score_detail": {
         "groups": {
@@ -43,6 +43,1804 @@
         "source_bonus": 0,
         "raw_score": 14,
         "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "2972ddd33580195a",
+      "title": "미군, 대중국 사이버전 역량 집중…“핵심 동맹과 제1도련선 방어”",
+      "source": "news.kbs.co.kr",
+      "source_domain": "news.kbs.co.kr",
+      "published_at": "2026-12-26T03:56:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748692&ref=A",
+      "naver_link": "https://n.news.naver.com/mnews/article/056/0012320622?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "국방부는 최첨단 인공지능(AI) 모델이 사이버전의 성격을 바꾸고 있는 \"짧지만 중대한 시기\"라면서 적대... 국방부는 특히 사이버 안보 분야에서 선도적인 자국 민간 기업들의 역량을 최대한 활용하기로 했습니다....",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "18ac10df7def1f84",
+      "title": "“사진·영상으로 3D 얼굴 뚝딱”…구글, 디지털 휴먼 기술 공짜로 풀었...",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2026-12-26T03:42:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01088966645682456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006430963?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "(자료=구글 GNM 공식 기술 문서, 그래픽=생성형 AI 활용 제작) 완성된 서비스 대신 기반 기술 무료 개방 디지털 휴먼은 생성형 AI 기업들의 새로운 사업 영역으로 떠오르고 있다. 기업 교육과 홍보 영상 제작을 넘어...",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1189d474656cacb6",
+      "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ...",
+      "source": "g-enews.com",
+      "source_domain": "g-enews.com",
+      "published_at": "2026-12-26T03:26:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
+      "naver_link": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "공장 3분의 1 가까이를 HBM에 배정하느라 일반 소비자 기기용 물량이 급감하는 셈이다. 여기에 AI 기술이... 큰 저평가 금융·방산 업종으로 시선을 넓히는 분산 전략도 거론된다. 김주원 글로벌이코노믹 기자",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d20c23f79d79fec0",
+      "title": "미군, 대중 사이버전 역량 집중...\"핵심 동맹과 제1도련선 방어\"",
+      "source": "ytn.co.kr",
+      "source_domain": "ytn.co.kr",
+      "published_at": "2026-12-26T03:20:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.ytn.co.kr/_ln/0104_202612260320525858",
+      "naver_link": "https://n.news.naver.com/mnews/article/052/0002451998?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "국방부는 최첨단 인공지능(AI) 모델이 사이버전의 성격을 바꾸고 있는 중대한 시기라며 중국을 억제하기 위한... 국방부는 특히 사이버 안보 분야에서 선도적인 자국 민간 기업들의 역량을 최대한 활용하기로 했습니다....",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1401cde87670da46",
+      "title": "[기획 시리즈:완결] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 ...",
+      "source": "g-enews.com",
+      "source_domain": "g-enews.com",
+      "published_at": "2026-12-26T03:12:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.g-enews.com/view.php?ud=20261226030628194420990b2dc5_1",
+      "naver_link": "https://www.g-enews.com/view.php?ud=20261226030628194420990b2dc5_1",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "전력망과 금융, 군수 수송망을 마비시키는 사이버전이 핵심 비대칭 전략으로 자리 잡았다. 2026년의 사이버전은 단순한 정보 절취나 홈페이지 마비 수준을 넘어, 인공지능(AI)이 스스로 시스템의 보안 취약점을 찾아내고...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b3e1268f5b9a58d6",
+      "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2026-12-26T03:12:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1186474",
+      "naver_link": "https://www.wikitree.co.kr/articles/1186474",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "일본은행은 공식 홈페이지에 올린 연설문에서 상업은행 예금과 함께 토큰화된 중앙은행 준비금을 금융 거래에 활용하는 가능성도 언급했다.소비자용 디지털 엔 아닌 금융기관 간 도매 결제이번 실험의 초점은...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "bb158467d1f1c422",
+      "title": "늙는 것이 아름다운 이유",
+      "source": "kmib.co.kr",
+      "source_domain": "kmib.co.kr",
+      "published_at": "2026-12-26T03:10:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.kmib.co.kr/article/20261225500385",
+      "naver_link": "https://n.news.naver.com/mnews/article/005/0001893534?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "게다가 인공지능(AI)을 이용해 누구나 인류가 쌓아 온 지식과 정보를 쉽게 접할 수 있게 되면서 AI를 잘 활용하는 젊은 사람들의 지식이 더 뛰어나 보이기도 합니다. 대표적인 예로 결혼식에서 주례사가 사라지는 현상을 들...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5b2f048382de9ef9",
+      "title": "[식품소비행태조사] 고물가에 장바구니부터 줄였다…식품 주 구입자 87....",
+      "source": "farminsight.net",
+      "source_domain": "farminsight.net",
+      "published_at": "2026-12-26T03:08:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.farminsight.net/news/articleView.html?idxno=17441",
+      "naver_link": "https://www.farminsight.net/news/articleView.html?idxno=17441",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "박미성 KREI 선임연구위원의 분석에 따르면 응답 주 구입자 880명 중 34.1%가 식단 정보 탐색이나 음식점·메뉴 선택에 AI를 활용한 경험이 있었고, AI 이용 경험자의 71.9%는 AI 추천이 실제 식품·외식 의사결정에 영향을...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a7576cf482ebcb89",
+      "title": "선행 기사 19건 불과 … “잘잘못 함께 나눌 소통 창구 갖춰야”",
+      "source": "kmib.co.kr",
+      "source_domain": "kmib.co.kr",
+      "published_at": "2026-12-26T03:03:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.kmib.co.kr/article/20261225500415",
+      "naver_link": "https://n.news.naver.com/mnews/article/005/0001893527?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "이렇게 모은 기사의 중복을 거르고 유형별로 분류해 집계하는 작업은 생성형 AI 클로드를 활용했다. 분석한 기사는 속보와 온라인 기사, 기사형 광고로 보이는 기사까지 포함해 5170건(올해 2331건, 지난해 2839건)이다. 기사...",
+      "pre_score": 0,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "ad_promo_noise": -15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ad_promo_noise": [
+            {
+              "term": "광고",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": -1,
+        "final_score": 0
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": true
+      }
+    },
+    {
+      "id": "b7039bd60d644f77",
+      "title": "평범한 시민에서 대통령까지! 무료 전략 MMO '에클레시아르' 전투 및 건...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T03:02:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229632",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229632",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "개발 과정에서 이미지와 오디오 제작에 생성형 AI를 활용했다는 사실도 스팀 상점 페이지를 통해 공개했다. '에클레시아르'는 공식 홈페이지에서 무료 계정을 생성해 별도의 게임 설치 없이 플레이할 수 있으며, 선택형...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "25c846dc3466c26c",
+      "title": "던전에서 길 잃은 손님을 업어 오는 RPG! 무료 웹게임 '던전에서 주워 왔...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:52:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229628",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229628",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "개발팀은 게임의 프로그램 코드와 이미지 제작 과정에서 인공지능(AI) 도구를 활용했다고 밝혔다. 현재 '던전에서 주워 왔다'는 던전 한 개 층을 개방한 상태로, 마련된 여섯 가지 과제를 모두 수행하는 데 약 5~10분이...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "73ab1801729432da",
+      "title": "빵집 밖에 손님이 남았다! 구하러 나갈까, 문을 닫을까? '셧 더 도어' 무...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:48:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229627",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229627",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "개발자는 일부 홍보 소재 및 영어 이외의 언어로 번역하는 작업에 생성형 AI를 활용했으며, 일부 게임 내 콘텐츠를 사전에 제작하는 과정에서도 제한적으로 활용했다고 밝혔다. 실제 게임 플레이 중에는 생성형 AI를...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "02e08454a321a6d6",
+      "title": "고양이끼리 붙어 있으면 안 된다! 무료 논리 퍼즐 '길고양이 퍼즐 이스...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:46:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229626",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229626",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "퍼즐의 배경으로는 이스탄불의 실제 거리를 활용했다. 다채로운 색상의 건물과 골목길로 유명한... 개발자 Alkocyr Game은 별도의 프로그래밍 지식 없이 생성형 AI 서비스 '클로드'의 도움을 받아 게임의 코드를...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d03089b033c64d83",
+      "title": "폐기될 사건 기록 속에 진실이 숨어 있다! 픽셀 추리 게임 '3호실' 출시...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:38:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229623",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229623",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "오프루트 스튜디오는 게임 내 이미지와 음악 제작에 생성형 AI 도구를 활용했으며, 게임의 기획과 이야기 집필, 개별 사건의 설계 및 프로그래밍은 개발팀이 직접 진행했다고 밝혔다. '3호실: 폐기 직전의 사건 기록'은...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "ce4b5626e9372f2d",
+      "title": "[2026 핫이슈! 방산 분야③] K-방산 호황에 전국 지자체 '방산도시' 경쟁",
+      "source": "goodmorningcc.com",
+      "source_domain": "goodmorningcc.com",
+      "published_at": "2026-12-26T02:34:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458351",
+      "naver_link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458351",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "인천 역시 항공·우주산업 기반을 활용한 AI 융합 무기체계 개발에 나서면서 방산도시 경쟁에 합류했다. 올해 방산도시 경쟁에서 주목할 점은 방위산업의 성장 기반이 일부 대기업과 전통적인 방산 집적지를 넘어...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "57e87eff4c7dc612",
+      "title": "낮에는 농사짓고 밤에는 좀비를 막는다! 협동 농장 경영 게임 '나다스' ...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:30:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229620",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229620",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "개발자는 한국어를 포함한 다국어 현지화 과정에서 인공지능(AI)의 도움을 받았으며, 게임 내 음악과 일부 효과음 및 이미지 제작에도 생성형 AI를 활용했다고 밝혔다. '나다스'의 무료 데모는 윈도우와 맥OS, 리눅스...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "89fefe8714a65d92",
+      "title": "전역한 25세 백수가 미소녀로 변했다! 인방 미연시 '스트림 러브' 펀딩 ...",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:28:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229619",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229619",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "개발팀은 펀딩 페이지를 통해 생성형 AI 활용 범위도 공개했다. 생성형 AI 서비스인 클로드를 게임 프로그램 코드 작성 보조와 펀딩 페이지의 패키지 구성표, 굿즈 목업, 일정표 등 안내 이미지 편집에 활용했으며, 캐릭터...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "297118f86451bdcf",
+      "title": "채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2026-12-26T02:10:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1186471",
+      "naver_link": "https://www.wikitree.co.kr/articles/1186471",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "이 시설은 AI 개발사 앤트로픽을 지원하는 데 쓰인다. 인도 덕분에 레이크 매리너의 수익 창출 용량은 두 배 이상으로 늘었다.이 개발에는 구글의 금융 지원이 붙었다. 구글은 2025년 8월 플루이드스택의 임대 의무...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1775952649a3444a",
+      "title": "[김영권의 기업 이야기]⑤ 토종 의류 브랜드의 저력",
+      "source": "kfenews.co.kr",
+      "source_domain": "kfenews.co.kr",
+      "published_at": "2026-12-26T02:06:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
+      "naver_link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "사진=한국금융경제신문 DB 한국금융경제신문=김영권 기자 | 1980년 9월 23일 서울 이화여대 앞에 두 평... 해외 유명 브랜드와 경쟁하려면 품질과 디자인뿐 아니라 브랜드에 대한 소비자들의 인식도 바꿔야 한다는...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "631dfabb48d76dc2",
+      "title": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다",
+      "source": "뉴시스",
+      "source_domain": "newsis.com",
+      "published_at": "2026-12-26T02:00:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923270",
+      "naver_link": "https://n.news.naver.com/mnews/article/003/0014407078?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "금융 AI",
+        "대출 AI"
+      ],
+      "description": "인공지능(AI) 거품 논란과 주식시장의 고평가 우려가 이어지는 가운데 세계적인 투자자 워런 버핏이 과거 금융위기 당시 보여준 투자 전략이 재조명됐다. 23일(현지 시간) 미국 투자 전문매체 모틀리풀은 내년 주식시장이...",
+      "pre_score": 44,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11,
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "금융위",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 7,
+        "raw_score": 44,
+        "final_score": 44
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f0a32f497ecc42aa",
+      "title": "명절에 치던 고스톱으로 저승을 돌파한다! '사신 고스톱' 스토브 출시",
+      "source": "gamechosun.co.kr",
+      "source_domain": "gamechosun.co.kr",
+      "published_at": "2026-12-26T02:00:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229616",
+      "naver_link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229616",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "비버 스튜디오는 게임의 그래픽과 시각적 에셋, 음악 및 음향, 텍스트와 내러티브, 코드, 현지화 등 제작 전반에 생성형 AI를 활용했다고 공개했다. 게임의 규칙과 밸런스, 세계관은 개발팀이 직접 설계했으며 AI를 활용해...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "545d51fe1974f806",
+      "title": "\"어디에 말해야 하나\"...울산, '민원 뺑뺑이' 없앤다",
+      "source": "ytn.co.kr",
+      "source_domain": "ytn.co.kr",
+      "published_at": "2026-12-26T01:51:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.ytn.co.kr/_ln/0115_202612260151297962",
+      "naver_link": "https://n.news.naver.com/mnews/article/052/0002451989?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "AI를 활용한 상담 지원 체계도 구축합니다. [노동완 / 울산시 행정국장 : 내년에는 '120 울산 민원 센터'를 중심으로 민원 서비스 혁신 원년이 될 것으로 기대하고 있습니다. '120 울산 민원 센터'가 시민의 말씀을 듣는 데...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9150403d56f5f4d1",
+      "title": "정부 북극항로 첫 발표문, '포항·영일만항'은 없었다",
+      "source": "hidomin.com",
+      "source_domain": "hidomin.com",
+      "published_at": "2026-12-26T01:48:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735397",
+      "naver_link": "https://www.hidomin.com/news/articleView.html?idxno=735397",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "금융위원회도 같은 자리에서 동남권투자공사 출자액 500억원이 2027년 본예산에 반영됐다고 보고했다. 나흘... 영일만항·포항신항 특화항만 조성 용역 2억원(도·시비 각 1억원)과 AI 극지해양기술 기본계획 용역...",
+      "pre_score": 25,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11,
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "금융위원회",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "금융위",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 25,
+        "final_score": 25
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6808e9ab5708cffa",
+      "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
+      "source": "donga.com",
+      "source_domain": "donga.com",
+      "published_at": "2026-12-26T01:43:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261225/135267578/2",
+      "naver_link": "https://n.news.naver.com/mnews/article/020/0003772604?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "오픈웨이트는 AI 모델의 학습 결과인 가중치를 공개해, 외부 개발자와 기업이 이를 내려받아 활용하거나 목적에 맞게 수정할 수 있도록 하는 방식이다. 중국 기업들은 이 같은 오픈웨이트 모델로 중국뿐 아니라 해외...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "754c765b190dfdc7",
+      "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출",
+      "source": "donga.com",
+      "source_domain": "donga.com",
+      "published_at": "2026-12-26T01:43:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261226/135268343/2",
+      "naver_link": "https://n.news.naver.com/mnews/article/020/0003772601?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "관세청은 22일 여행자 휴대품 세관 신고 웹에 인공지능(AI)을 쓴 해킹으로 판단되는 비정상적인 접근을... 행정기관 업무용 이메일 등 행정안전부 소관 시스템, 한국수력원자원, 금융보안원 등도 공격 대상이 됐다....",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "669dbcdd34190f47",
+      "title": "트럼프, 의회 압박에 ‘거부권’ 접어… 中 “무역질서 파괴 단호 대응...",
+      "source": "donga.com",
+      "source_domain": "donga.com",
+      "published_at": "2026-12-26T01:43:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.donga.com/news/Inter/article/all/20261226/135268479/2",
+      "naver_link": "https://n.news.naver.com/mnews/article/020/0003772596?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "법안이 발효돼도 시행 과정에서 행정부의 권한을 활용해 수출 규제의 파급력을 제한하고, 중국과 일부 동맹국의 반발을 무마하려는 시도로 풀이된다. 실제 반도체법 중 AI 감시법, 즉 오버워치법에 의하면 미국의 저성능...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "29898742631a2170",
+      "title": "AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’",
+      "source": "donga.com",
+      "source_domain": "donga.com",
+      "published_at": "2026-12-26T01:43:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261225/135267564/2",
+      "naver_link": "https://n.news.naver.com/mnews/article/020/0003772593?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "미국 금리 인상과 기관 자금 이탈로 약세가 이어지던 중 인공지능(AI)이 기존 암호 체계를 위협할 수... “전통 금융보다 먼저 양자컴퓨터 공격을 막을 보안 체계를 갖추면 ‘신뢰 프리미엄’을 얻을 수 있다”고...",
+      "pre_score": 3,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22,
+          "market_noise": -25
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "market_noise": [
+            {
+              "term": "목표가",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 3,
+        "final_score": 3
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": true
+      }
+    },
+    {
+      "id": "7c9743f857290d3e",
+      "title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2026-12-26T01:40:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1186470",
+      "naver_link": "https://www.wikitree.co.kr/articles/1186470",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "미국 금융 전문 매체 인베스터스 비즈니스 데일리는 차익 실현 움직임과 차기 AI 모델의 이용 제한 정책에 대한 반발이 부담으로 작용했다고 봤다. 미국 하원이 대중국 반도체 수출통제 법안을 통과시키면서 AI...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "e0ec6f37913eaf54",
+      "title": "[뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드…AI혁신·서민금융·해킹...",
+      "source": "issuenbiz.com",
+      "source_domain": "issuenbiz.com",
+      "published_at": "2026-12-26T01:30:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83026",
+      "naver_link": "http://www.issuenbiz.com/news/articleView.html?idxno=83026",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자",
+        "채무조정"
+      ],
+      "description": "소상공인과 자영업자, 청년 등의 채무조정과 신용회복, 경제적 자립 지원을 체계적으로 추진하기 위해서다. 투자금융과 기업금융, 자본시장, 글로벌본부는 생산적금융총괄 산하에 배치했다. 정보보호 조직 개편도...",
+      "pre_score": 57,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "ai_issue": 15,
+          "customer_demand": 15
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "자영업자",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "서민금융",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 57,
+        "final_score": 57
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "cb14923d85c901cd",
+      "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] 탄탄한 기술력을...",
+      "source": "한국경제",
+      "source_domain": "magazine.hankyung.com",
+      "published_at": "2026-12-26T01:18:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://magazine.hankyung.com/job-joy/article/202612262710d",
+      "naver_link": "https://magazine.hankyung.com/job-joy/article/202612262710d",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "교보생명"
+      ],
+      "description": "최근에는 대형 보험사인 교보생명과도 긴밀하게 협업하며 블록체인 기술의 실질적인 상용화를 이끌고 있다. 이현기 대표(31)가 2020년 8월에 설립했다. “이큐비알홀딩스는 다양한 블록체인 사업을 하고 있으며, 현재는...",
+      "pre_score": 23,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "보험사",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "교보생명",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 9,
+        "raw_score": 23,
+        "final_score": 23
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a2a7ff17410f8320",
+      "title": "칩피크설·금리…주가는 앞당겨 반영했다",
+      "source": "joongang.co.kr",
+      "source_domain": "joongang.co.kr",
+      "published_at": "2026-12-26T01:14:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.joongang.co.kr/article/25490912",
+      "naver_link": "https://n.news.naver.com/mnews/article/353/0000057771?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "인공지능(AI) 산업에 참여하고 있는 기업의 투자 규모는 궁극적으로 이들이 창출할 수 있는 수익의 크기에... 금융시장의 가격 변수는 실물경제의 향방을 바꿔 놓기도 한다. 주가가 크게 오르면 기업들의 자금 조달이...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "4f426cd7621237e5",
+      "title": "美 하원 원내총무 에머, '블록체인 규제 명확성 법안' 독립 재발의 예고...",
+      "source": "jemin.com",
+      "source_domain": "jemin.com",
+      "published_at": "2026-12-26T01:14:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855206",
+      "naver_link": "https://www.jemin.com/news/articleView.html?idxno=855206",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "기사 이해를 위해 ai로 제작된 이미지 미국 하원에서 다수당 원내총무를 맡고 있는 톰 에머(공화·미네소타)... 그는 BRCA가 여러 행정부를 거쳐 이어진 금융범죄단속네트워크(FinCEN) 지침을 법률로 명확히 하는 취지라고...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9206dba182216aa5",
+      "title": "달러 올해 7.9% 뛰며 4년래 최대 상승…몸값 높인 원화가치 역주행, 7.8%...",
+      "source": "joongang.co.kr",
+      "source_domain": "joongang.co.kr",
+      "published_at": "2026-12-26T01:13:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.joongang.co.kr/article/25490911",
+      "naver_link": "https://n.news.naver.com/mnews/article/353/0000057770?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "인공지능(AI) 투자 열풍에 따른 미국의 견조한 경제성장과 추가 금리 인상 전망이 맞물린 결과다. 미국을... 금융시장에선 Fed의 내년 1월 기준금리 인상 확률을 85% 수준으로 보고 있다. 달러 강세에 주요국 통화...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "e5bd30e9c0b4d004",
+      "title": "비트코인 어찌하오리까…60% 폭락에 큰손들 셈법도 엇갈려",
+      "source": "joongang.co.kr",
+      "source_domain": "joongang.co.kr",
+      "published_at": "2026-12-26T01:05:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.joongang.co.kr/article/25490908",
+      "naver_link": "https://n.news.naver.com/mnews/article/353/0000057767?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "인공지능(AI)과 양자컴퓨터의 발전으로 암호화폐 보안이 뚫릴 수 있다는 우려에 미국의 긴축 기조까지... 금융감독원 전자공시시스템에 따르면 비트맥스는 지난 21~22일 보유 비트코인 552개가량을 모두 팔고 달러...",
+      "pre_score": 25,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11,
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "금융감독원",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 25,
+        "final_score": 25
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c3e11cbbec07bfcd",
+      "title": "카드 빚 1조3천억불 육박…빚 부담 줄이는 4가지 방법",
+      "source": "koreadaily.com",
+      "source_domain": "koreadaily.com",
+      "published_at": "2026-12-26T01:02:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.koreadaily.com/article/20261225080030051",
+      "naver_link": "https://www.koreadaily.com/article/20261225080030051",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "신용점수",
+        "채무조정",
+        "카드사 대출"
+      ],
+      "description": "기존 카드 잔액을 무이자 카드로 이전하거나 상대적으로 금리가 낮은 개인대출로 통합하는 방식이다. 일부 잔액 이전 카드는 최장 21개월까지 연 0%의 프로모션 금리를 제공하지만, 이전 금액의 3~5%를 수수료로...",
+      "pre_score": 24,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 24,
+        "final_score": 24
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0fa0bed5ce9750b0",
+      "title": "모기지 수수료 면제 혜택, 업체들이 챙겼다",
+      "source": "koreadaily.com",
+      "source_domain": "koreadaily.com",
+      "published_at": "2026-12-26T01:02:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.koreadaily.com/article/20261225080023163",
+      "naver_link": "https://www.koreadaily.com/article/20261225080023163",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리"
+      ],
+      "description": "전문가들은 첫 주택 구매자들이 여러 대출업체의 금리와 수수료를 비교하는 것은 물론 수수료 면제 대상에 해당하는지, 실제 절감액은 얼마인지, 면제 혜택 적용 전후 금리에 어떤 차이가 있는지 구체적으로 확인해야...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "bbfed9337107af41",
+      "title": "“사기 피해금 찾아준다”… 연말 2차 사기 주의보",
+      "source": "koreadaily.com",
+      "source_domain": "koreadaily.com",
+      "published_at": "2026-12-26T01:00:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.koreadaily.com/article/20261225080009448",
+      "naver_link": "https://www.koreadaily.com/article/20261225080009448",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "연말 쇼핑 시즌을 맞아 소비자의 개인정보와 금융정보를 노린 사기가 기승을 부리는 가운데 기존 피해자를 다시 노리는 2차 사기에도 주의가 요구된다. 최근 폭스비즈니스에 따르면 뱅크오브아메리카(BOA)는 연말...",
+      "pre_score": 12,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 12,
+        "final_score": 12
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f3d296102d29b53b",
+      "title": "존 리 존리의부자학교 대표 \"주식투자 유일한 목적은 노후준비… 직접투...",
+      "source": "weekly.chosun.com",
+      "source_domain": "weekly.chosun.com",
+      "published_at": "2026-12-26T00:50:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://weekly.chosun.com/news/articleView.html?idxno=61094",
+      "naver_link": "https://n.news.naver.com/mnews/article/053/0000064157?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "차라리 진입 규제를 대폭 낮춰 제도권 안으로 들어오게 한 뒤, 투명하게 감독하고 불법 행위 시 패가망신하도록 처벌을 강화하는 것이 진짜 소비자 보호다.\" - 서울이 금융허브가 되려면. \"잠재력은 충분하다. 홍콩과...",
+      "pre_score": 12,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 12,
+        "final_score": 12
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "e5b0675839833f31",
+      "title": "올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락",
+      "source": "jnilbo.com",
+      "source_domain": "jnilbo.com",
+      "published_at": "2026-12-26T00:37:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T04:24:21+09:00",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098155",
+      "naver_link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098155",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "전세대출",
+        "주택담보대출"
+      ],
+      "description": "\"신축 입주 2배, 구축 거래 어렵다\" 최은선 한국공인중개사협회 광주시회장은 \"올해 평년 비해 광주권역에 입주 신축 물량이 2배 정도 많아서 구축 거래가 어렵다\"며 \"특히 시중은행 주택담보대출이 5%후반까지...",
+      "pre_score": 26,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 26,
+        "final_score": 26
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6be39b1ccd5a3616",
+      "title": "“디지털 먹통에 대비하라”… 다시 뜨는 종이 지도·라디오·열쇠",
+      "source": "chosun.com",
+      "source_domain": "chosun.com",
+      "published_at": "2026-12-26T00:37:00+09:00",
+      "published_date": "2026-12-26",
+      "collected_at": "2026-12-26T00:37:09+09:00",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/26/U6QWL5H5MFGENJEU5VR56E5FOA",
+      "naver_link": "https://n.news.naver.com/mnews/article/023/0004017624?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "인공지능(AI)으로 고도화하는 사이버 공격이나 대규모 정전 등 디지털 인프라 마비에 대비해 아날로그... 티프 매클럼 캐나다 중앙은행 총재는 지난 15일 사이버 공격에 따른 금융 전산망 장애에 대비해 현금 확보를...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
       },
       "flags": {
         "trusted_source": false,
