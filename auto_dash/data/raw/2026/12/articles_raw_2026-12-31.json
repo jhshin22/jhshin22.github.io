@@ -1,8 +1,2901 @@
 {
   "target_date": "2026-12-31",
-  "updated_at": "2026-12-31T00:57:41+09:00",
-  "count": 52,
+  "updated_at": "2026-12-31T05:23:13+09:00",
+  "count": 118,
   "articles": [
+    {
+      "id": "dd7a694d79bb892d",
+      "title": "선정 [2026 주택ㆍ분양시장 10대 뉴스] 안 팔리는 지방… 서...",
+      "source": "대한경제",
+      "source_domain": "dnews.co.kr",
+      "published_at": "2026-12-31T05:22:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301532027550395",
+      "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301532027550395",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "주택시장 대출"
+      ],
+      "description": "■ 기준금리 3차례 인상… 매수심리 주춤 한국은행 기준금리가 2.5% 수준에서 3.25%까지 치솟으면서 주택 거래시장과 분양시장에는 악재로 작용했다. 대출규제와 맞물려 조달과 상환에 모두 영향을 미치면서...",
+      "pre_score": 12,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 6,
+        "raw_score": 12,
+        "final_score": 12
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9e65d2c8e987adb9",
+      "title": "머스크의 그록, 앤트로픽 모델 무단 활용 의혹…AI 보안주 주목",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519432",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519432",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "일론 머스크가 이끄는 우주기업 스페이스X가 앤트로픽의 인공지능(AI) 모델 클로드를 무단으로 활용해 자체 AI 모델 그록을 훈련했다는 의혹이 제기됐다. 앤트로픽은 접속 차단과 감사 조치에 나섰고, 스페이스X는 관련...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "79f3cac1b4db449e",
+      "title": "정부, 금융·통신·공공 핵심 시스템 3천여 개 보안점검…2027년 1월 보안...",
+      "source": "dailysecu.com",
+      "source_domain": "dailysecu.com",
+      "published_at": "2026-12-31T05:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210614",
+      "naver_link": "https://www.dailysecu.com/news/articleView.html?idxno=210614",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "■ 핵심 정보시스템 3000여 개 보안점검…AI 기반 사이버 위협 대응 강화 정부는 금융·통신·공공 분야 핵심 정보시스템 3000여 개를 대상으로 보안점검을 실시한다. 금융과 통신, 공공서비스는 사이버 공격이 발생할 경우...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "3e1244af286d9923",
+      "title": "재능대, 인천 앵커사업 6개 대학 연합 '제물포 원도심 팝업 캠퍼스' 운영",
+      "source": "cstimes.com",
+      "source_domain": "cstimes.com",
+      "published_at": "2026-12-31T05:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=733915",
+      "naver_link": "https://www.cstimes.com/news/articleView.html?idxno=733915",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "재능대학교가 운영한 제물포 원도심 팝업 캠퍼스에서 AI 기반 뷰티 체험 프로그램에 시민들이 참여하고... 첫날인 24일에는 6개 대학 관계자들이 모인 가운데 개회식이 치러졌으며 함께 진행된 유휴공간 활용 아이디어...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9e1013d6d3a95748",
+      "title": "서울대 시험서 또 AI 부정행위…1개월 정학 처분",
+      "source": "yonhapnewstv.co.kr",
+      "source_domain": "yonhapnewstv.co.kr",
+      "published_at": "2026-12-31T05:19:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "http://www.yonhapnewstv.co.kr/news/MYH20261231051824Oc1",
+      "naver_link": "https://n.news.naver.com/mnews/article/422/0000941380?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "서울대가 올해 2학기 중간고사에서 인공지능(AI)을 활용해 부정행위를 한 컴퓨터공학부 소속 학생에게 1개월 유기정학 처분을 내렸습니다. 다만 대학 측은 당사자가 특정될 수 있어 교과목과 구체적인 부정행위 방식...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "216c7fb071783e9f",
+      "title": "뉴욕주, 지니어스법 반영한 스테이블코인 규정 확정…1월 18일 시행",
+      "source": "jemin.com",
+      "source_domain": "jemin.com",
+      "published_at": "2026-12-31T05:16:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856436",
+      "naver_link": "https://www.jemin.com/news/articleView.html?idxno=856436",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "기사 이해를 위해 ai로 제작된 이미지 미국 뉴욕주 금융서비스국이 30일(현지시간) 연방법 테두리에 맞춘 스테이블코인 규칙(23 NYCRR 202)을 최종 확정했다. 연방 지니어스법이 발효하는 내년 1월 18일부터 시행되고...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a13dee219229174d",
+      "title": "[주간 코스닥 외국인] 반도체도 옥석 가리기…태성·샘씨엔에스 사고 테...",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:16:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519431",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519431",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "다우데이타는 IT 서비스와 금융 관련 사업 등을 기반으로 사업을 전개하고 있다. 이번 외국인 매매의 핵심은 2차전지와 로봇, AI·의료 분야에 대한 관심이 이어지는 가운데 같은 업종 안에서도 매수와 매도가 뚜렷하게...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "cefcf010a5bfce48",
+      "title": "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재...",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:14:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519430",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519430",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "노타는 AI 모델 경량화와 최적화 기술을 바탕으로 다양한 산업의 AI 활용을 지원한다. AI가 데이터센터 중심에서 산업 현장과 단말기 등으로 확산하면 연산 효율과 비용 절감 기술의 중요성이 커질 수 있다. 기관의 매수세가...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c44a5061cc2ea433",
+      "title": "[주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉...",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:12:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519429",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519429",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "연말을 앞두고 2차전지와 인공지능(AI) 반도체, 전력 인프라, 방산, 바이오 등 여러 업종으로 매수세가 분산된... 금융주에서는 키움증권과 한국금융지주, 미래에셋증권이 순매도 대상에 올랐다. 증권업은 주식 거래대금과...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "24b26a61b6c0aa95",
+      "title": "오라클, 브로드컴서 최대 21조원 빌려 오픈AI 맞춤형 칩 산다",
+      "source": "ddaily.co.kr",
+      "source_domain": "ddaily.co.kr",
+      "published_at": "2026-12-31T05:10:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.ddaily.co.kr/page/view/2026123105084558303",
+      "naver_link": "https://n.news.naver.com/mnews/article/138/0002253833?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "금융 AI",
+        "대출 AI",
+        "대출 금리"
+      ],
+      "description": "오라클이 미국 증권거래위원회(SEC)에 제출한 서류에 따르면 대출 금리는 연 5.5% 고정이다. 오라클은 2029년 3월29일까지 자금을 인출할 수 있다. 인출한 돈은 5년간 분기마다 나눠 갚는다. 11월30일 기준으로 이...",
+      "pre_score": 45,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 45,
+        "final_score": 45
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6b680daba22e7744",
+      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…셀트리온·삼성...",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:10:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519428",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519428",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "등 금융주도 기관의 순매도 명단에 이름을 올렸다. 이번 기관 수급에서 확인되는 핵심은 반도체와 바이오, 방산, 에너지 등 성장 산업에 대한 선별적 매수다. 삼성전자와 SK하이닉스의 동반 매수는 AI 반도체 시장에 대한...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b64633fbcb56caeb",
+      "title": "코스포 김재원 의장 “AI 강국의 답은 스타트업 강국”…규제 부처와 직...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2026-12-31T05:08:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1187870",
+      "naver_link": "https://www.wikitree.co.kr/articles/1187870",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "인공지능(AI) 경쟁력을 대기업이 아닌 스타트업에서 찾겠다는 메시지다.김재원 코스포 의장은 30일 2027년... 글로벌 스타트업 행사인 컴업(COMEUP)을 통해 쌓은 해외 네트워크를 활용해 행사 개최에 그치지 않고 해외 투자...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "bf044023c1b6037e",
+      "title": "“국민의 불행 위에 정부 성공 세워선 안 돼”…공공기관 이전 중단 청...",
+      "source": "segye.com",
+      "source_domain": "segye.com",
+      "published_at": "2026-12-31T05:07:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.segye.com/newsView/20261230516317?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187070?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채",
+        "소상공인 대출",
+        "주택담보대출"
+      ],
+      "description": "부부 두 사람의 소득을 전제로 주택담보대출 원리금과 자녀 양육비, 교육비 등을 감당하는 가정에서 배우자 한 명이 직장을 그만두고 지방으로 함께 이주하는 것은 쉽지 않다는 설명이다. 가족이 함께 이주하지 못하면...",
+      "pre_score": 32,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 32,
+        "final_score": 32
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f2e1abf91820d0cd",
+      "title": "코스피 23% 뛰었는데 내 계좌는 왜…삼성전자·SK하이닉스 고점에 산 개...",
+      "source": "segye.com",
+      "source_domain": "segye.com",
+      "published_at": "2026-12-31T05:07:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.segye.com/newsView/20261231500836?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187069?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "서울 여의도 금융가 위로 먹구름이 드리워져 있다. 기사 특정내용과 무관. 언스플래시 지수만 보면 올해... 상반기에는 인공지능(AI) 투자 열풍으로 메모리 반도체 수요가 늘면서 삼성전자와 SK하이닉스가 지수를...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "16ba8c8642315a83",
+      "title": "[신년기획]①사람·기술·문화 함께하는 새해를 향해",
+      "source": "sidae.com",
+      "source_domain": "sidae.com",
+      "published_at": "2026-12-31T05:07:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.sidae.com/article/2026123009462134161",
+      "naver_link": "https://n.news.naver.com/mnews/article/417/0001169765?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "피지컬 AI 분야에서 한국의 강점은 공장에 오랫동안 사람과 로봇이 함께 일하며 쌓은 경험이다. 한국은 반도체·자동차·정밀부품 등 제조업 경쟁력과 풍부한 로봇 활용 경험을 앞세워 미국과 중국이 주도하는 경쟁에...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "82043fd7c5943bfa",
+      "title": "마통 갚을까 주담대 갚을까… 연말 보너스 ‘빚테크’",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2026-12-31T05:05:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231031004?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003713712?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "마이너스통장",
+        "은행권 대출",
+        "주담대",
+        "주택담보대출"
+      ],
+      "description": "반면 주택담보대출(주담대)은 연말정산 때 누리는 세금 혜택까지 따져봐야 한다. 30일 금융권에 따르면 1000만원을 연 4% 정기예금에 1년간 넣으면 이자소득세(15.4%)를 떼고 33만 8400원을 손에 쥔다. 같은 돈으로 연 7...",
+      "pre_score": 72,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 42
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "주담대",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 72,
+        "final_score": 72
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "214ea96d6e89ad5b",
+      "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2026-12-31T05:05:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261231005500091?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "증류란 기존 AI 모델의 답변을 활용해 다른 모델을 훈련하는 방식이다. 상위 모델을 이용해 그에 버금가는 경량 모델을 구축하는 데 쓰이기도 하는 기법이지만, 대다수 기업은 외부의 증류 작업을 약관 등을 통해...",
+      "pre_score": 38,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 10,
+        "raw_score": 38,
+        "final_score": 38
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "e48aa8813e3c16e5",
+      "title": "이재명 정부 2년차 결산…경제는 회복, 외교는 확장, 민생·정국은 '숙제...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2026-12-31T05:05:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.news1.kr/politics/president/6403702",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009373769?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "일자리·금융·주거 등 3대 민생 프로젝트를 통한 체감경기 회복과 반도체에 편중된 성장 구조 개선, 전월세... 인공지능(AI)을 활용한 복지 혜택 선제적 안내와 청년층의 국민연금 조기가입 지원 등이 대표적이다. 노동...",
+      "pre_score": 35,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 7,
+        "raw_score": 35,
+        "final_score": 35
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1ce284217265e863",
+      "title": "‘셀프 채점’ 생산적 금융 자랑… 당국은 시장 평가 강화 고심",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2026-12-31T05:05:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231031007?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003713715?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "마이너스통장"
+      ],
+      "description": "마이너스통장처럼 필요한 만큼 꺼내 쓰는 한도대출의 집계 방식도 제각각이다. 가령 기업이 100억원의 대출 한도를 받아 실제 10억원만 썼다면 신한·하나금융은 10억원을, 우리금융은 100억원을 실적으로 잡는다. 두...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "마이너스통장",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7e9b432ff1919926",
+      "title": "조선소서 용접하고 장바구니 결제까지…채팅창 밖으로 나온 AI",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2026-12-31T05:04:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01489126645684096&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433074?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "네이버쇼핑에서는 인공지능(AI) 에이전트가 장바구니에 담아둔 전기요를 대신 결제해줬다. 몇 초 뒤 카드... 국내에서 최신 장비를 활용하는 연구와 핵심 부품부터 완성 장비까지 직접 만드는 사업이 나란히 추진되는...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "66550c91683804da",
+      "title": "[인사]",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2026-12-31T05:04:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.seoul.co.kr/news/peoples/movement/2026/12/31/20261231024003?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003713702?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "엄경원△온라인도매시장운영본부 금융시스템부장 윤용범△홍콩지사장 김광석 ◇관리자 전보... 차지은△AI전략실장 정수한△스포츠진흥실장 서은정△스포츠인재실장 이도엽△스포츠시설안전실장 성제현△기금관리실장...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "2643d829a8a5206e",
+      "title": "구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2026-12-31T05:03:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003713670?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "모델 가중치는 AI가 데이터에서 배운 지식과 패턴을 압축해 담아 둔 핵심 내부 값으로 AI 업계에서 ‘보물’로 여겨진다. 공격자가 이를 활용해 구글 서비스의 일부를 복제할 위험도 있다. 이번 사건이 모델 코드 유출의...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c26417662442b717",
+      "title": "[이코노 브리핑] 우리금융, AI 내부통제 플랫폼 가동 외",
+      "source": "segye.com",
+      "source_domain": "segye.com",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.segye.com/newsView/20261230515230?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187064?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "준법·자금세탁방지·정보보호·금융소비자보호 4개 부문의 필수 내부통제 활동을 총 142개의 표준관리항목으로 체계화했다. 원·위안 직거래시장 조성자 10곳 선정 재정경제부와 한국은행은 2027년도 원·위안...",
+      "pre_score": 27,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 27,
+        "final_score": 27
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "63290f4b91ce455a",
+      "title": "[사설]수출 호황에도 기업심리 급랭…성장 낙관론 경계해야",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01476006645684096&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433070?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "올해 한국 경제는 인공지능(AI) 열풍에 따른 반도체 호황에 힘입어 3%대 후반의 성장률과 사상 처음으로 수출... 소모적 정쟁으로 경제의 불확실성을 키워서는 안 된다. 반도체 호황의 여력을 경제 체질 개선에 활용해야 한다.",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7146dbf97ff3b35e",
+      "title": "핀테크 혁신 위축 우려… 지분 투자 금융권도 ‘비상’",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231002002?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003713651?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "카드사 대출"
+      ],
+      "description": "16% 포인트 하락해 배당과 대출 여력이 줄어들 수 있다고 본다. 하나금융은 외부기관을 통해 지분 가치를... 원화 스테이블코인 시장에는 은행·카드사·증권사뿐 아니라 글로벌 결제기업과 블록체인 업체도 뛰어들 수...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "카드사",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "4292000087ac21d1",
+      "title": "[경제 단신] 삼성, CES서 차세대 게이밍 모니터 공개 외",
+      "source": "segye.com",
+      "source_domain": "segye.com",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.segye.com/newsView/20261230515068?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187065?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "해당 제품은 로봇 주행과 작업에 필요한 지도와 경로 정보, 설정 파일, AI 모델 등을 허가 없이 변경하려는... 위해 단지 내 어린이집의 임대료를 면제하고, 이를 교재비와 견학비, 특별활동비 등에 활용하도록 하고 있다.",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5b4988320cbce59a",
+      "title": "650만명 받은 대장암 검사…고위험군 1기 절반이나 놓쳤다고?",
+      "source": "segye.com",
+      "source_domain": "segye.com",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.segye.com/newsView/20261231500803?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187067?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "업체는 연구 결과를 건강보험 적용을 추진하는 근거로 활용할 계획이다. 김 교수는 “대장암 검진에서... 생성형 AI 제작. 현재 국가검진은 50세 이상을 대상으로 매년 분변잠혈검사를 하고, 이상 소견이 나오면...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "11a2d75043138d7a",
+      "title": "판매 마진 14%…중국차, 독일 딜러 잡으니 고객이 따라왔다",
+      "source": "hani.co.kr",
+      "source_domain": "hani.co.kr",
+      "published_at": "2026-12-31T05:02:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.hani.co.kr/arti/economy/car/1294439.html",
+      "naver_link": "https://n.news.naver.com/mnews/article/028/0002839319?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "그는 “독일 소비자들에게 새 브랜드를 알리는 홍보대사가 딜러들인 만큼 먼저 이들의 마음을 얻어야 한다”며 “단순히 좋은 차만 내놓는다고 되는 게 아니라, 차량·부품 주문과 보증관리, 리스·금융·보험 등...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6cdfffc7ac4aaf19",
+      "title": "수출 웃고 내수 울었던 韓경제..중동전쟁 충격 딛고 반도체 질주 [2026결...",
+      "source": "파이낸셜뉴스",
+      "source_domain": "fnnews.com",
+      "published_at": "2026-12-31T05:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.fnnews.com/news/202612301421040752",
+      "naver_link": "https://n.news.naver.com/mnews/article/014/0005626982?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "신용평가"
+      ],
+      "description": "하지만 하반기로 갈수록 인공지능(AI) 투자 확대에 따른 반도체 수출이 급증하면서 수출 1조달러를... 글로벌 금융위기 당시인 2009년 3월 이후 약 17년 만이다. 정부는 국내시장 복귀 계좌(RIA) 출시 등 환율 안정 대책을...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11,
+          "ai_issue": 8,
+          "weak_relevance": -5
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "금융위",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "weak_relevance": [
+            {
+              "term": "환율",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 7,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": true
+      }
+    },
+    {
+      "id": "7f87dde39adaab00",
+      "title": "사라진 검찰·AI 부정행위·曺 탄핵…롤러코스터 탄 2026[노컷한컷]",
+      "source": "nocutnews.co.kr",
+      "source_domain": "nocutnews.co.kr",
+      "published_at": "2026-12-31T05:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.nocutnews.co.kr/news/6628766",
+      "naver_link": "https://n.news.naver.com/mnews/article/079/0004225464?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "박종민 기자 'AI 부정행위 막아라' 앞치마 입고 논술시험 21일 서울 동대문구 경희대학교에서 2027학년도 논술시험을 보는 수험생이 인공지능(AI) 활용 부정행위를 막기 위해 배부된 일회용 앞치마를 입고 있다....",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7b544455761e7e6c",
+      "title": "[단독] 모두의 AI ‘에이닷올’ 답변 출처 논란… 검색 순위 높은 문서...",
+      "source": "chosun.com",
+      "source_domain": "chosun.com",
+      "published_at": "2026-12-31T05:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/31/NVDKD5HNTZET3B4JNBD2IRDPRI",
+      "naver_link": "https://n.news.naver.com/mnews/article/023/0004018518?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "출처로 활용하도록 설계된 것으로 나타났다. AI 답변 출처를 사실 관계와 정확성, 신뢰도가 아닌 인기를 기준으로 삼은 것이다. 지난 15일 모두의 AI 출시 직후 이용자들 사이에선 SK텔레콤 컨소시엄이 개발한 에이닷올이...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "ee0f26acf9175a81",
+      "title": "[열린송현] 행복한 메모리, 불편한 메모리",
+      "source": "서울경제",
+      "source_domain": "sedaily.com",
+      "published_at": "2026-12-31T05:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.sedaily.com/article/20132618?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/011/0004698231?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "초고령화에 대응해 AI를 결합한 미래형 복지와 병력 감소에 대비한 국방개혁을 서둘러야 한다. 셋째, 산업과 금융이다. 중국과 어디서 경쟁하고 어디서 협력할지 실행계획을 세우고, 메모리 이후의 성장동력과 에너지를...",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b966a189367ccc81",
+      "title": "[테크차이나] 중국 대학의 전공 재편…신설만큼 중요한 모집 중단",
+      "source": "전자신문",
+      "source_domain": "etnews.com",
+      "published_at": "2026-12-31T05:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.etnews.com/20261217000068",
+      "naver_link": "https://n.news.naver.com/mnews/article/030/0003502547?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "한국에서도 대학이 인공지능(AI)이나 반도체 학과를 신설하면 몇 명을 선발할지가 먼저 화제가 된다. 기업이... 중국 교육부의 전공 설치 지침에는 성급 교육 당국이 정책 지침과 자원 배분, 재정 지원을 함께 활용할 수...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 6,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1d2ba9e2d726e83d",
+      "title": "“남편 병원비 급해서”…연 4600% 불법사채까지 손 대는 서민들",
+      "source": "joongang.co.kr",
+      "source_domain": "joongang.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.joongang.co.kr/article/25492277",
+      "naver_link": "https://n.news.naver.com/mnews/article/025/0003576405?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융감독원 대출",
+        "대출 금리",
+        "신용대출",
+        "연체율",
+        "저신용자",
+        "저축은행 대출",
+        "카드론"
+      ],
+      "description": "지난 6월 말 기준 개인신용대출 잔액 상위 30개 업체의 신규 대출금액 중 생활비가 73%, 다른 대출 상환이 9.9%를 차지했다. 빌린 돈의 80% 이상이 생계 유지나 기존 빚을 갚는 데 쓰인 셈이다. 이자 부담도 만만치 않다....",
+      "pre_score": 53,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "대출 상환",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 53,
+        "final_score": 53
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "32d2bb97c4da234d",
+      "title": "오라클도 코어위브도 하락…AI 데이터센터 투자 부담 커졌나",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519424",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519424",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "오픈AI 자체 칩 구매를 위한 대규모 금융 구조는 AI 인프라 확보 경쟁이 단순한 반도체 수급을 넘어 기업 간 자금 조달과 장기 임대 계약으로 확대되고 있음을 보여준다. AI 데이터센터의 성장성이 실제 매출과...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d7271a3bbef01b58",
+      "title": "사법 대격변 맞은 로펌…2027년 ‘신뢰·전문성·AI’에 방점 [사법 대전...",
+      "source": "etoday.co.kr",
+      "source_domain": "etoday.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.etoday.co.kr/news/view/2665158",
+      "naver_link": "https://www.etoday.co.kr/news/view/2665158",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "또 \"지평은 이러한 변화에 발맞춰 지난해 AI바이오헬스케어센터, AI-Infra센터, AI기업지배구조센터, AI미래금융센터 등 AI시대를 선도하는 전문조직을 확대하며 분야 간 경계를 넘는 통합 솔루션을 제공해 왔다\"면서 새해에도...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "fc2d0d80376d6091",
+      "title": "서혜란 토스뱅크 CFO “끊임없는 금융혁신⋯리더는 다음 사람 걸어갈 길...",
+      "source": "etoday.co.kr",
+      "source_domain": "etoday.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.etoday.co.kr/news/view/2665950",
+      "naver_link": "https://www.etoday.co.kr/news/view/2665950",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "금융 AI",
+        "대출 AI",
+        "대출 금리"
+      ],
+      "description": "자산부채관리위원회(ALCO) 의장으로서 시장금리 변화에 따른 손익 분석을 정교화해 예금·대출 금리 결정에 반영했다. 서 CFO는 당장 비용이 많이 들거나 수익성이 낮다는 이유로 새로운 시도의 발목을 잡아서는 안 된다고...",
+      "pre_score": 24,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 24,
+        "final_score": 24
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "df476ff2cc9fb759",
+      "title": "머니투데이 오프라인 헤드라인-31일",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/society/2026/12/31/2026123022534610690",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462246?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "열풍' [금융] 5대銀 올 순익 17조…성과급 '대박' 행진 [바이오] 환자 충분히 보면 '별도수가' '3분 컷' 진료실 바꾼다 [미래산업·ICT] '채팅·AI 챗봇'으로…개발자 군단, 자체 서비스 도전 [건설 부동산] '태릉CC...",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "챗봇",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "39d28967a025d42f",
+      "title": "올해 전세난은 예고편?…내년 집값 밀어올릴 전월세 대란 온다[부릿지]",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/estate/2026/12/31/2026123014364699049",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462249?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 규제",
+        "전세대출"
+      ],
+      "description": "임대사업자의 대출까지 제한하니 임대차시장에서 매물이 돌기 어려워지는 겁니다. 정부는 신축 공급으로 해결하겠다고 하지만 지금 우리가 얘기하는 건 착공이잖아요. 전세는 실제 거주 수요이기 때문에 당장 집이...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 8,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0f61a32313f7705f",
+      "title": "독과점 막으려다 혁신까지 막았나…네이버·두나무 결합 '불허'",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/economy/2026/12/31/2026123020545413733",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462248?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "글로벌 빅테크와 금융기업들이 디지털자산 시장 선점에 사활을 건 상황에서 국내 시장의 경쟁 구도에 갇힌 규제가 오히려 국내 기업의 글로벌 경쟁력을 약화하고 소비자 후생을 떨어뜨릴 수 있다는 지적이다. 여당에서도...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 8,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "48ddf3b2ac1a4603",
+      "title": "공정위가 막은 네이버·두나무 결합…'10조 투자' 글로벌 청사진 흔들",
+      "source": "newswhoplus.com",
+      "source_domain": "newswhoplus.com",
+      "published_at": "2026-12-31T05:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78465",
+      "naver_link": "https://www.newswhoplus.com/news/articleView.html?idxno=78465",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "글로벌 빅테크들이 AI 기반 상거래와 디지털금융 시장 선점에 속도를 내는 가운데 국내 플랫폼과 디지털자산 기업 간 대규모 기술·자본 결합은 13개월간의 심사 끝에 제동이 걸렸다. 기업결합을 전제로 추진했던 10조원...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b549157ad5e88f44",
+      "title": "미 연준 위원들 \"내년 기준금리 추가 인상이 적절\"",
+      "source": "ytn.co.kr",
+      "source_domain": "ytn.co.kr",
+      "published_at": "2026-12-31T04:58:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.ytn.co.kr/_ln/0104_202612310458326465",
+      "naver_link": "https://n.news.naver.com/mnews/article/052/0002454203?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "다만 AI·기술 부문에 대한 재평가, 금융 시장 변동성, 지정학적 위험으로 금리 경로가 달라질 수 있으며, 일부는 2% 목표 달성을 위한 긴축이 노동 시장 둔화를 동반할 수 있다고 짚었습니다. 화면제공 : 연방준비제도",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "612939ea507c00b8",
+      "title": "충남신보, 적극행정 빛났다…'충남도 우수기관' 선정",
+      "source": "tournews21.com",
+      "source_domain": "tournews21.com",
+      "published_at": "2026-12-31T04:52:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.tournews21.com/news/articleView.html?idxno=151422",
+      "naver_link": "https://www.tournews21.com/news/articleView.html?idxno=151422",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "신용평가",
+        "채무조정"
+      ],
+      "description": "충남신보는 2026년 11월 기준 도민 2069건의 무료 금융복지 상담을 지원했으며, 신용회복위원회와 법률구조공단 등 전문기관과 연계해 총 122억5000만 원 규모의 채무조정을 지원했다. 금융지원 사각지대에 놓인 도민에게...",
+      "pre_score": 27,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 27,
+        "final_score": 27
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "2b2f8c986694c79e",
+      "title": "Fed, 12월 실제 ‘빅스텝’ 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
+      "source": "한국경제",
+      "source_domain": "hankyung.com",
+      "published_at": "2026-12-31T04:51:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.hankyung.com/article/202612312374i",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005371712?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "다수 참석자는 강력한 수요를 등에 업은 기업들이 비용 상승분을 소비자에게 전가하는 데 자신감을... Fed 참석자들은 최근 주가 하락과 기업 자금조달 비용 상승, 달러 강세 등으로 금융 여건이 긴축됐지만 여전히...",
+      "pre_score": 15,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 9,
+        "raw_score": 15,
+        "final_score": 15
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7560bf2a68dda197",
+      "title": "오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글...",
+      "source": "biz.sbs.co.kr",
+      "source_domain": "biz.sbs.co.kr",
+      "published_at": "2026-12-31T04:46:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://biz.sbs.co.kr/article_hub/20000355998?division=NAVER",
+      "naver_link": "https://n.news.naver.com/mnews/article/374/0000552215?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "금융소비자",
+        "대출 AI",
+        "약관대출"
+      ],
+      "description": "한 눈에 보는 해외 경제 이슈 ▲오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속... 증류는 한 AI 모델의 답변으로 다른 모델을 훈련시키는 방식으로, 앤트로픽을 비롯한 대부분 AI 기업이 이용약관에서...",
+      "pre_score": 46,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 46,
+        "final_score": 46
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "441bc4af28b74fa7",
+      "title": "[정해균의 Zoom-人] 인물로 돌아본 2026년…올해 대한민국 경제·산업계...",
+      "source": "newsinside.kr",
+      "source_domain": "newsinside.kr",
+      "published_at": "2026-12-31T04:40:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5083044",
+      "naver_link": "https://www.newsinside.kr/news/articleView.html?idxno=5083044",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "반도체에서 전력 인프라로, 방산과 조선에서 글로벌 항공산업으로, 전통 금융에서 자본시장 혁신으로, 그리고 식품과 뷰티에서 세계 소비자의 일상으로 한국 기업들의 활동 무대는 넓어지고 있다. 물론 한 해의 성과가...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d3db2b1c67a9e1d5",
+      "title": "오픈AI 칩에 21조원 쏟아붓는 오라클…한미반도체도 주목받는 이유는?",
+      "source": "pinpointnews.co.kr",
+      "source_domain": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T04:38:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519422",
+      "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519422",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "대출 금리"
+      ],
+      "description": "대출 금리는 연 5.5%로 알려졌다. 오라클과 브로드컴은 앞서 해당 규모의 융자 계획을 금융 당국에 공시했지만, 구체적인 반도체 구매 대상은 공개하지 않았다. 이번 거래에서 눈길을 끄는 대목은 오라클이 구매 자금을...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6de5cf1c30d26a17",
+      "title": "공정위, 네이버-두나무 기업결합 불허",
+      "source": "donga.com",
+      "source_domain": "donga.com",
+      "published_at": "2026-12-31T04:35:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+      "naver_link": "https://n.news.naver.com/mnews/article/020/0003773706?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "양사는 지난해 11월 네이버 검색·쇼핑·결제 서비스에 두나무 블록체인 기술을 접목해 글로벌 디지털 금융시... 해외직구 시장에서 경쟁하던 지마켓과 알리익스프레스도 지난해 소비자 데이터 분리와 독립 운영 등을...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "aabdc01e0d574112",
+      "title": "[우보세] \"올해 버텨낸 당신, 이미 작은 성공 쌓았다\"",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T04:30:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/opinion/2026/12/31/2026122610285347139",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462244?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI"
+      ],
+      "description": "그는 취업문이 좁아질수록 AI를 활용한 1인 창업이 대안이 된다고 본다. 도와주는 기관과 투자처가 늘어 창업 환경도 좋아졌다고 했다. 다만 청년의 용기에만 맡길 일은 아니라고 했다. 3년쯤 적자가 나면 대출이 끊기는...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 8,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d6f971a30a86be6b",
+      "title": "오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속",
+      "source": "biz.sbs.co.kr",
+      "source_domain": "biz.sbs.co.kr",
+      "published_at": "2026-12-31T04:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://biz.sbs.co.kr/article_hub/20000355992?division=NAVER",
+      "naver_link": "https://n.news.naver.com/mnews/article/374/0000552209?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI"
+      ],
+      "description": "미국 정보기술(IT) 인프라 기업 오라클이 오픈AI가 자체 설계한 인공지능(AI) 칩 구매를 위해 21조원 규모의 대출 자금을 조달하기로 했습니다. 오라클은 오픈AI의 데이터센터용 AI칩 '할라페뇨' 구매를 위해 브로드컴에서...",
+      "pre_score": 34,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 34,
+        "final_score": 34
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0f86882dfe4bb6df",
+      "title": "연준 12월 의사록…\"물가 진전 정체\", 거의 모든 참석자 추가 인상 적절",
+      "source": "cbci.co.kr",
+      "source_domain": "cbci.co.kr",
+      "published_at": "2026-12-31T04:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640241",
+      "naver_link": "https://www.cbci.co.kr/news/articleView.html?idxno=640241",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "대출 금리"
+      ],
+      "description": "연준 이사회는 기준금리 인상과 함께 지급준비금 이자율(IORB)을 4.15%로, 연방기금 대출금리(primary credit rate)를 4.25%로 12월 10일부터 인상하는 안을 만장일치로 승인했다. \"물가 2% 향한 진전 정체\"…물가 위험은...",
+      "pre_score": 18,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 18,
+        "final_score": 18
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "38d9910685e1dea5",
+      "title": "[2026 청약 결산 3부작〈상〉] 통장의 심판 '쏠림'",
+      "source": "straightnews.co.kr",
+      "source_domain": "straightnews.co.kr",
+      "published_at": "2026-12-31T04:08:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318968",
+      "naver_link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318968",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "주택담보대출"
+      ],
+      "description": "지난해 6월 수도권 주택담보대출에 6억원 한도가 걸렸다. 10월에는 15억원 초과 4억원, 25억원 초과 2억원으로 더 조였다. 올해는 기준금리가 세 차례 올라 연 3.25%가 됐다. 그사이 전국 민영 단지의 평균 분양가는...",
+      "pre_score": 32,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 32,
+        "final_score": 32
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0eb63b84af628916",
+      "title": "AI 구독료 100만원 내면 75만원은 인프라로…지역에 남는 건 '고용 수십...",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T04:03:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/tech/2026/12/31/2026122110414288822",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462228?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI"
+      ],
+      "description": "기업들이 매달 지불하는 AI(인공지능) 구독료는 소프트웨어 개발사를 넘어 거대한 물리·금융 인프라로... 조달한 대출 이자와 리스료로 10만원 안팎이 빠져나간다. 문제는 이런 자금 흐름이 데이터센터가 들어서는...",
+      "pre_score": 42,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 8,
+        "raw_score": 42,
+        "final_score": 42
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7a23fe09992067d6",
+      "title": "코스피 절반이 삼전닉스…AI가 바꾼 부의 지도",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T04:01:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/stock/2026/12/31/2026122214510034763",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462226?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "다만 ICT 업종뿐만 아니라 제조업·금융업·서비스업 등 전 업종으로 범위를 넓히면 AI 도입이 미치는... 부분이 소비자에게 돌아갈 수 있다. 반대로 시장 지배력이 높은 기업이 비용 절감 효과를 이익으로 확보하면...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "86a1ba4c8cf88498",
+      "title": "[사설] 최악의 롤러코스터 증시가 주는 교훈",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T04:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/opinion/2026/12/31/2026123015464974061",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462224?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융감독원 대출",
+        "신용대출"
+      ],
+      "description": "퇴직금·이사자금·신용대출까지 끌어다 고점에 뛰어든 개인투자자들은 큰 상처를 입었다. 한 기업분석연구소는 올해 개인투자자의 코스피 추정 손실이 29조 원에 육박한다고 집계했다. 금융감독원장조차 단일종목...",
+      "pre_score": 45,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "policy_regulation": 11
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "policy_regulation": [
+            {
+              "term": "금융감독원",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 8,
+        "raw_score": 45,
+        "final_score": 45
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5f36e19dd52f91c6",
+      "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2026-12-31T03:34:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261231003700091?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016528976?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI"
+      ],
+      "description": "스타게이트 데이터센터 투입 전망…오픈AI, IPO 앞두고 연산비용 절감할듯 권영전 특파원 = 미국 정보기술(IT) 인프라 기업 오라클이 오픈AI가 자체 설계한 인공지능(AI) 칩 구매를 위해 21조원 규모의 대출 자금을...",
+      "pre_score": 44,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 10,
+        "raw_score": 44,
+        "final_score": 44
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c50e81ca7ab97ae9",
+      "title": "\"생활비 없어\"… 대부업 이용자 76만명 육박",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2026-12-31T03:32:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.mt.co.kr/finance/2026/12/31/2026123019311667298",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462215?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융감독원 대출",
+        "대출 금리",
+        "신용대출",
+        "연체율"
+      ],
+      "description": "대형 대부업체의 개인신용대출 평균금리가 연 18%를 웃도는 가운데 신규대출액의 70% 이상은 생활비 마련이 목적인 것으로 나타났다. 30일 금융감독원이 내놓은 '2026년 상반기 대부업 실태조사 결과'에 따르면...",
+      "pre_score": 81,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "policy_regulation": 11,
+          "industry_strategy": 24
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "policy_regulation": [
+            {
+              "term": "금융감독원",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "대부업",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 8,
+        "raw_score": 81,
+        "final_score": 81
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7d3ef7ed55bb7d78",
+      "title": "뉴욕주 스테이블코인 규정, 지니어스법과 같은 날 시행…거래소는 건별...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2026-12-31T03:10:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1187867",
+      "naver_link": "https://www.wikitree.co.kr/articles/1187867",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "금융서비스국은 6월 9일 규정 초안을 공개한 바 있고, 이번에 이를 확정했다.Asrow 직무대행은 “뉴욕은 소비자를 보호하고 책임 있는 혁신을 가능하게 하는 명확하고 탄탄한 가드레일을 가상통화 업계에 마련하는 데...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "06402fc162f0167c",
+      "title": "[분석] 대동은 숨기지 않았다, 우리가 읽지 않았다",
+      "source": "farminsight.net",
+      "source_domain": "farminsight.net",
+      "published_at": "2026-12-31T02:22:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.farminsight.net/news/articleView.html?idxno=17465",
+      "naver_link": "https://www.farminsight.net/news/articleView.html?idxno=17465",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "신용평가"
+      ],
+      "description": "한국기업평가는 2024년 12월 11일 대동의 등급전망을 '부정적'으로 낮췄고, 닷새 뒤 나이스신용평가가 뒤를 따랐다. 1년 안에 갚아야 할 단기차입금이 전체 차입금의 90.7%라는 언론의 지적도 나왔다. 주가 역시 그해 46...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용평가",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "65e24296880b0e41",
+      "title": "비트코인 44% 하락에도 토큰 4분의 1은 선방…수익·매입이 성과 갈랐다",
+      "source": "tokenpost.kr",
+      "source_domain": "tokenpost.kr",
+      "published_at": "2026-12-31T02:08:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.tokenpost.kr/news/blockchain/462553",
+      "naver_link": "https://www.tokenpost.kr/news/blockchain/462553",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "수수료 수익을 올리는 프로토콜이 다수 포함된 금융 부문이 가장 좋은 성과를 냈다. 밈 암호화폐가 속한 소비자·문화 부문은 가장 부진했다. 토큰 선정에서 펀더멘털의 중요성이 2027년에 더욱 커질 것으로...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "fca8e6afa76b670b",
+      "title": "오산시, 현장소통부터 지역화폐까지 하반기 10대 시정뉴스 소개",
+      "source": "m-i.kr",
+      "source_domain": "m-i.kr",
+      "published_at": "2026-12-31T02:04:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037109",
+      "naver_link": "https://www.m-i.kr/news/articleView.html?idxno=2037109",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "소상공인 대출",
+        "전세대출"
+      ],
+      "description": "◇ 청년·신혼부부 정착 지원 청년·신혼부부의 주택 임차보증금 대출이자를 지원하고 임신·출산·육아 관련 원스톱 지원체계를 구축했다. LH 든든전세로 입주하는 주거용 오피스텔에 업무용 상·하수도 요금이 부과되는...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "336db064584c51ff",
+      "title": "[2027 해외 유망주] 테이크투 ② 주가는 내리막, 월가는 '매수'…2월 실...",
+      "source": "newspim.com",
+      "source_domain": "newspim.com",
+      "published_at": "2026-12-31T01:47:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.newspim.com/news/view/20261231000018",
+      "naver_link": "https://www.newspim.com/news/view/20261231000018",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "신용점수",
+        "신용평가"
+      ],
+      "description": "주가는 메타크리틱 점수를 호재로 출시 전날 6.2% 뛰었다가, 출시 당일에는 증시 전반의 매도세 속에 3.7... ◆ 신용평가사는 이미 등급을 올렸다 신용시장의 평가는 한발 앞서 달라졌다. 무디스 레이팅스는 12월 초...",
+      "pre_score": 26,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용평가",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 26,
+        "final_score": 26
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b7274ec93f1fb469",
+      "title": "공정위, 초대형 빅딜 불허…'네이버페이+업비트' 1조원대 빅딜 무산",
+      "source": "pennmike.com",
+      "source_domain": "pennmike.com",
+      "published_at": "2026-12-31T01:44:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=135703",
+      "naver_link": "https://www.pennmike.com/news/articleView.html?idxno=135703",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "이번 결정은 국내 디지털 금융산업의 경쟁 구도를 둘러싼 논쟁으로 이어질 전망이다. 공정위는 국내 시장에서 독과점 형성을 막고 소비자 선택권을 보호하는 데 초점을 맞췄다. 반면 기업들은 글로벌 빅테크와 디지털자산...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a9db2e66f42e237f",
+      "title": "대표가 직접 고객 불편 챙긴 한화생명…신속민원 '반나절'로 줄였다",
+      "source": "apnews.kr",
+      "source_domain": "apnews.kr",
+      "published_at": "2026-12-31T01:26:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054783",
+      "naver_link": "https://www.apnews.kr/news/articleView.html?idxno=3054783",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자",
+        "보험계약대출",
+        "보험사 대출",
+        "약관대출"
+      ],
+      "description": "서류나 보장 내용에 관한 단순 문의는 콜센터에서 즉시 해결하고 보험계약대출과 계약서류, 각종 증명서 관련 민원은 신속민원으로 분류해 하루 이내 답변을 원칙적인 목표로 삼았다. 별도의 사실관계 확인이 필요한...",
+      "pre_score": 54,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "industry_strategy": 16
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "보험계약대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "한화생명",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 54,
+        "final_score": 54
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "ad9eb35b9cfae139",
+      "title": "[은행] 하나금융, 첫 TNFD 보고서…우리금융, AI로 내부통제 강화…IBK저...",
+      "source": "webeconomy.co.kr",
+      "source_domain": "webeconomy.co.kr",
+      "published_at": "2026-12-31T01:20:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434660",
+      "naver_link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434660",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "금융소비자",
+        "대출 AI",
+        "은행권 대출",
+        "저축은행 대출"
+      ],
+      "description": "준법·자금세탁방지·정보보호·금융소비자보호 등 4개 부문의 표준관리항목은 그룹 공통 39개와 그룹사별 특성을 반영한 103개 등 총 142개다. 각 그룹사가 정해진 주기에 따라 이행 결과와 증빙자료를 등록하면 AI가...",
+      "pre_score": 52,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 52,
+        "final_score": 52
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "70f448e46427751b",
+      "title": "신년특집〉혼인지원금 최대 100만원…새해 달라지는 전남광주",
+      "source": "jnilbo.com",
+      "source_domain": "jnilbo.com",
+      "published_at": "2026-12-31T01:00:00+09:00",
+      "published_date": "2026-12-31",
+      "collected_at": "2026-12-31T05:22:36+09:00",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096891",
+      "naver_link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096891",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "소상공인 대출"
+      ],
+      "description": "중소기업에 취업한 청년의 학자금 대출 상환 지원사업도 특별시 전역으로 확대해 월 최대 10만원을... 소상공인이 근로자를 신규 채용하면 1명당 월 50만원의 인건비를 지원하는 사업도 특별시 전역으로 확대된다....",
+      "pre_score": 23,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "대출 상환",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 23,
+        "final_score": 23
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
     {
       "id": "85f9e2506b155ef1",
       "title": "정동길 신아기념관...천을 엮고, 세상을 엮고, 취향을 엮어온 100년의 이...",
