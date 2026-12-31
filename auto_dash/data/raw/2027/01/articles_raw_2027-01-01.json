@@ -1,8 +1,4009 @@
 {
   "target_date": "2027-01-01",
-  "updated_at": "2027-01-01T01:14:20+09:00",
-  "count": 83,
+  "updated_at": "2027-01-01T05:39:07+09:00",
+  "count": 166,
   "articles": [
+    {
+      "id": "ebe58e2a1aa1e176",
+      "title": "이재명 대통령 신년사…K자형 성장 극복·AI 기본사회 추진",
+      "source": "ddaily.co.kr",
+      "source_domain": "ddaily.co.kr",
+      "published_at": "2027-01-01T05:37:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ddaily.co.kr/page/view/2027010105314434099",
+      "naver_link": "https://n.news.naver.com/mnews/article/138/0002253933?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "주거, 일자리, 서민금융 등 '3대 민생 프로젝트'를 국정 전면에 배치하고 인공지능(AI) 기본사회도 추진한다. 이 대통령은 이날 새벽 5시 유튜브로 신년사를 공개했다. 그는 \"격차를 키우는 K자형 성장을 극복하고 함께...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c8da6cea89cbc34c",
+      "title": "미국 너머 찾는 투자 기회…아시아로 보폭 넓힌다",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:36:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01492406648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433606?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "대만과는 반도체를 중심으로 AI 밸류체인 전반에서 공조하려는 움직임이 나타났다. 특히 양국 산업 경쟁력을 활용한 투자·사업 협력 가능성이 부각됐다. 이달 초 대만 정부가 지원하는 스타트업 플랫폼 스타트업...",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "16367b04379f0ec8",
+      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2027-01-01T05:35:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016530875?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "최근 연합뉴스의 설문조사에 응한 박금철 국제금융센터 원장, 안성배 대외경제정책연구원(KIEP)... 지난해 소비자물가상승률은 2.7%로 2023년 3.6%를 기록한 후 3년 만에 가장 높은 수준이었다. 체감 물가를 보여주는...",
+      "pre_score": 22,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 10,
+        "raw_score": 22,
+        "final_score": 22
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7613130c47dd80f2",
+      "title": "이재명 대통령 2027년 신년사 \"K-성장 전환·양극화 극복 총력\"",
+      "source": "globale.co.kr",
+      "source_domain": "globale.co.kr",
+      "published_at": "2027-01-01T05:34:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.globale.co.kr/news/articleView.html?idxno=42574",
+      "naver_link": "https://www.globale.co.kr/news/articleView.html?idxno=42574",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "핵심으로 다룬 민생·성장 축에서는 주거·일자리·서민금융 3대 민생 프로젝트를 최우선 과제로 내세웠다.... 인공지능 분야에서는 '모두 아이' 육성과 AI 기본사회 구상을 거론했다. 사회·시장 개혁 축에는 초안전사회와...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1c42432fcbf01ea4",
+      "title": "[김대호 인물] 2027년 슈퍼리치 부자 순위... 머스크 vs 젠슨황",
+      "source": "g-enews.com",
+      "source_domain": "g-enews.com",
+      "published_at": "2027-01-01T05:34:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.g-enews.com/view.php?ud=202701010530178038906806b77b_1",
+      "naver_link": "https://www.g-enews.com/view.php?ud=202701010530178038906806b77b_1",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "이는 AI 산업의 무게추가 하드웨어 독점 기업에서 파운데이션 모델과 소프트웨어 혁신 기업으로 다변화되고 있음을 시사한다. 한국의 슈퍼리치 지형도는 여전히 반도체와 전통 재벌 가문, 그리고 금융·바이오 신흥...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0727e915f2d1d0c3",
+      "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2027-01-01T05:33:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20270101008000034?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016530874?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "※ 이 기사는 인공지능(AI) 기술을 활용해 제작되었습니다. 인공지능이 쓴 초고와 기상청 데이터 등을 토대로 취재 기자가 최종 기사를 완성했으며 데스킹을 거쳤습니다. 기사의 원 데이터인 기상청 기상예보는...",
+      "pre_score": 24,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 10,
+        "raw_score": 24,
+        "final_score": 24
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "cdfe430b19152197",
+      "title": "핵 시설에 정체불명 드론 출몰… 미 “레이저 방어체계 구축”",
+      "source": "kmib.co.kr",
+      "source_domain": "kmib.co.kr",
+      "published_at": "2027-01-01T05:33:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.kmib.co.kr/article/20270101500007",
+      "naver_link": "https://n.news.naver.com/mnews/article/005/0001894726?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "기술을 활용한 방어 체계 구축에 나섰다. 31일(현지시간) 월스트리트저널(WSJ) 보도에 따르면 미... 특히 저가 순항미사일 성격의 장거리 제트 추진 드론과, GPS·무선 신호 없이 자율 항법을 가능하게 하는 AI 칩(Nvidia 칩...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "da9e53c6908430f7",
+      "title": "백악관 해싯 \"사이버 위험 낮아졌다\"…\"양자내성암호 전환 더 서둘러야...",
+      "source": "ddaily.co.kr",
+      "source_domain": "ddaily.co.kr",
+      "published_at": "2027-01-01T05:32:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ddaily.co.kr/page/view/2027010105231721995",
+      "naver_link": "https://n.news.naver.com/mnews/article/138/0002253932?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "케빈 해싯(Kevin Hassett) 미국 백악관 국가경제위원회(NEC) 위원장이 인공지능(AI)발 암호 위협을 둘러싼... CNBC에 따르면 첫 경고 이후 몇 주 동안 주정부와 금융기관, 구글(Google) 등을 노린 공격이 늘었다. 이들...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d724679885e91a94",
+      "title": "[시선집중] S&P500 데드크로스 안고 여는 2027년…1월 인상 확률 87%",
+      "source": "the-today.com",
+      "source_domain": "the-today.com",
+      "published_at": "2027-01-01T05:32:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=96015",
+      "naver_link": "https://www.the-today.com/news/articleView.html?idxno=96015",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "한은도 7·8·11월 세 차례 인상해 넉 달 사이 2.50%에서 3.25%로 올렸고, 11월 금융통화위원회가 공개한... 비농업 고용, 오전 10시 미시간대 소비자심리 잠정치(1월)·도매재고 확정치(11월), 오후 3시 소비자신용(11월)",
+      "pre_score": 12,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 12,
+        "final_score": 12
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "dc5a7629a9395516",
+      "title": "2026년은 AI, 2027년 강타할 키워드 ‘양자컴’ 핵심만 뽑았다",
+      "source": "chosun.com",
+      "source_domain": "chosun.com",
+      "published_at": "2027-01-01T05:31:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.chosun.com/economy/money/2027/01/01/HFF7B2QUQJGS3JPAC7A334TJ6I",
+      "naver_link": "https://n.news.naver.com/mnews/article/023/0004018712?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "채 교수는 방송에서 양자 역학 원리부터 금융·보안을 바꿀 양자 컴퓨터의 파급력과 과제, 투자 유의점까지... 채 교수는 “현재 양자 컴퓨터는 방식별 500~6000큐비트지만 인공지능(AI)과 난제를 풀려면 100만 큐비트가...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d133e8b627a8c8e2",
+      "title": "자산관리·AI 수익 확대…5대 은행장 새해 승부수",
+      "source": "sidae.com",
+      "source_domain": "sidae.com",
+      "published_at": "2027-01-01T05:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.sidae.com/article/2026123112525315973",
+      "naver_link": "https://n.news.naver.com/mnews/article/417/0001169900?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "가계대출",
+        "금융 AI",
+        "금융감독원 대출",
+        "대출 AI",
+        "대출 규제",
+        "은행권 대출"
+      ],
+      "description": "가계대출에 의존한 성장에 제약이 커지면서 은행권의 경영 전략은 기업금융과 자산관리, 인공지능(AI) 중심으로 재편되고 있다. 올해 5대 은행 중 KB국민·신한·하나은행은 수장을 교체했고 우리·NH농협은행은 현직...",
+      "pre_score": 74,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "industry_strategy": 8,
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 74,
+        "final_score": 74
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c2fa21d684852450",
+      "title": "이찬우 농협금융 회장 \"내년 '지속가능한 성장궤도'…안전판 역할 강화...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/finance/bank/6404744",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375842?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "금융 AI",
+        "금융소비자",
+        "금융위원회 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "신용평가",
+        "전세대출",
+        "주담대",
+        "취약차주"
+      ],
+      "description": "우대금리는 새희망홀씨대출 최대 0.5%포인트(p), 개인사업자 대출 최대 0.2%p, 주담대·전세대출 최대 0.3%p다. 둘째, 상환 유예다. NH농협캐피탈은 2026년 6월 'NH올원더풀 시니어 재도약 금융지원' 제도를 새로 마련해, 실직...",
+      "pre_score": 51,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주담대",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "전세대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 51,
+        "final_score": 51
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "dd1de0557218ee44",
+      "title": "AI, 누구의 미래인가…풍요를 약속한 기술, 불안해진 사람들",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/it-science/internet-platform/6399542",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375844?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "미국 노동자의 AI 활용 실태를 연구한 알렉산더 빅 미국 세인트루이스 연방준비은행 선임 경제정책자문역 등은 AI를 활용해 10시간 동안 처리한 업무를 AI 없이 수행하려면 약 14시간이 필요했을 것으로 추산했다. 이렇게...",
+      "pre_score": 35,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 7,
+        "raw_score": 35,
+        "final_score": 35
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "8e25d7cad2783931",
+      "title": "\"이재명의 소명\"…'집권 3년차' 대통령 신년사에 담긴 양극화 극복 의지...",
+      "source": "머니투데이",
+      "source_domain": "mt.co.kr",
+      "published_at": "2027-01-01T05:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.mt.co.kr/politics/2027/01/01/2027010101361982096",
+      "naver_link": "https://n.news.naver.com/mnews/article/008/0005462720?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "그러면서 양극화 완화의 방법론으로 \"주거, 일자리, 서민금융으로 대표되는 3대 민생 프로젝트를 국정의... 육성 △모두의 AI 육성 등에 속도를 내겠다고 했다. 양극화 완화를 위한 기본 토대로는 △안전과 생명 △공정과...",
+      "pre_score": 30,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 30,
+        "final_score": 30
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c2d8156d3466d348",
+      "title": "[신년사] 하태경 보험연수원장 \"올해 독립경영 원년… 외부 인사 개입 ...",
+      "source": "the-biz.co.kr",
+      "source_domain": "the-biz.co.kr",
+      "published_at": "2027-01-01T05:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734427",
+      "naver_link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734427",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "대상으로 AI 실무 교육도 강화한다. 그동안 일반인을 중심으로 운영해 온 디지털자산 교육은 보험업계를 비롯한 금융권 전반으로 확대한다. 성적 우수자에게 비트코인을 장학금으로 지급하는 방안도 추진한다....",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "10f31bec818494ef",
+      "title": "장세일 영광군수 “기회를 넘어, 영광의 새로운 100년 도약 시대 열 것”",
+      "source": "breaknews.com",
+      "source_domain": "breaknews.com",
+      "published_at": "2027-01-01T05:24:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.breaknews.com/1266173",
+      "naver_link": "http://www.breaknews.com/1266173",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "미래교육재단에 66억 4천만 원을 투입해 장학사업, 대학생 등록금 지원, AI... 2조 8,500억 원 규모의 통합지방정부지원기금을 활용해 숙원사업을 앞당기고 선제적...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "bb2c80b9d0cc6bed",
+      "title": "달러화, 2026년 9.32% 상승…2015년 이후 최대 연간 상승폭",
+      "source": "thefairnews.co.kr",
+      "source_domain": "thefairnews.co.kr",
+      "published_at": "2027-01-01T05:22:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99556",
+      "naver_link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99556",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "미국 연방준비제도(Fed·연준)의 긴축적 통화정책과 인공지능(AI) 산업으로의 글로벌 투자자금 유입, 금융시장 불확실성에 따른 안전자산 선호 심리가 달러화 강세를 이끌었다. 연준이 지난 30일 공개한 12월...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "eaa56a41009c6a32",
+      "title": "임종룡 우리금융 회장 \"키워드는 성장과 혁신\"…55조 통합 생보사 출범",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:20:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/finance/general-finance/6404429",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375839?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "금융 AI",
+        "대출 AI",
+        "대출 금리",
+        "보험사 대출",
+        "생명보험 대출",
+        "신용대출",
+        "저축은행 대출",
+        "취약차주"
+      ],
+      "description": "금리 인상기에 늘어나는 차주의 이자 부담을 덜기 위해서는 개인신용대출 연 7% 금리상한제를 지속 운영하고 '포용 온렌딩 대출'을 새롭게 추진한다. 증시 변동성에는 맞춤형 포트폴리오와 투자상품 사후관리, '회전거래...",
+      "pre_score": 68,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "차주",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 68,
+        "final_score": 68
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "63b9388c8e24af18",
+      "title": "[사설] 커지는 고물가·고금리 경고음… 취약층 부담부터 덜어야",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:18:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2027/01/01/20270101027012?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714069?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채",
+        "금융소비자",
+        "연체율"
+      ],
+      "description": "세계적 긴축기조가 2030조원 넘는 가계부채, 높아지는 중소기업·자영업자 연체율 등에 치명적 영향을 미치지 않도록 모니터링을 강화해야겠다. 단기 연체가 장기 연체를 거쳐 신용불량으로 이어지지 않도록 금융소비자...",
+      "pre_score": 49,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "연체율",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "연체",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "자영업자",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 49,
+        "final_score": 49
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "ea8f125d4d9e5f28",
+      "title": "하나금융 함영주 \"Hana DNA 정착 원년…포용·디지털·혁신·초격차\"",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:15:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/finance/general-finance/6404613",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375837?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "금융 AI",
+        "금융소비자",
+        "대출 AI",
+        "소상공인 대출",
+        "자영업자 대출",
+        "채무조정"
+      ],
+      "description": "하나은행은 기존 고금리 대출의 채무조정 프로그램을 강화하고 정책서민금융 공급을 대폭 늘리겠다. 성실 상환 차주에 대한 금리 감면 및 이자 캐시백 혜택도 강화하겠다. 소상공인과 자영업자를 위해서는 실질적인...",
+      "pre_score": 54,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "자영업자",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "차주",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 54,
+        "final_score": 54
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d225fb017c8be5a5",
+      "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-①...",
+      "source": "ekn.kr",
+      "source_domain": "ekn.kr",
+      "published_at": "2027-01-01T05:12:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ekn.kr/web/view.php?key=20261223027576748",
+      "naver_link": "https://www.ekn.kr/web/view.php?key=20261223027576748",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "신용평가"
+      ],
+      "description": "나이스신용평가(나신평)는 엔비디아의 그래픽처리장치(GPU)뿐 아니라 구글의 텐서처리장치(TPU) 등 빅테크 기업들의 자체 AI 가속기 도입이 메모리반도체 수요처를 다변화할 것으로 내다봤다. 주요 메모리 업체들이...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용평가",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0fd6d8e6da3d0b22",
+      "title": "청년문화패스 20→34세로 확대",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:11:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01485846648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433605?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "분야에 더해 영상·영화, 웹툰, 캐릭터, 출판, 애니메이션 등 총 6개 장르로 지원 대상을 넓힌다. 지원 예산은 올해 75억원에서 내년 149억원으로 늘어난다. 약 1100개 기업과 900개 창작물의 AI 활용을 지원할 계획이다.",
+      "pre_score": 37,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 37,
+        "final_score": 37
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "72b6f782980b83b8",
+      "title": "진옥동 신한금융 회장 \"새해 키워드는 '신뢰'…효율은 AI가, 책임은 사람...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/finance/general-finance/6404164",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375836?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "AI 활용",
+        "가계대출",
+        "가계부채",
+        "금융 AI",
+        "금융소비자",
+        "대출 AI",
+        "대출 금리",
+        "대환대출",
+        "보험계약대출",
+        "보험사 대출",
+        "저신용자"
+      ],
+      "description": "이에 고금리 가계대출 고객의 금리 인하와 장기 연체채권 소각, 1금융권 대환대출 등을 통해 서민과 중·저신용자에 대한 금융 지원을 확대하겠다고 밝혔다. 코스피는 올해 점진적인 상승세를 이어가겠지만 하반기로...",
+      "pre_score": 83,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9,
+          "ai_issue": 15,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "대환대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "연체",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "저신용자",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 83,
+        "final_score": 83
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "93205edb0ab198c8",
+      "title": "[새해 달라지는 것] 충남도, 첫째 출산 1000만원·행복바우처 재도입",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/local/daejeon-chungnam/6404672",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375834?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "1월에는 AI·디지털 전환을 추진하는 중소기업에 300억 원 규모(최대 30억 원, 기업부담 3.5% 고정금리, 도... 청년농업인 스마트팜 금융지원은 2년 거치 5년 상환에 더해 3년 거치 7년 상환도 선택할 수 있게 된다....",
+      "pre_score": 29,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 7,
+        "raw_score": 29,
+        "final_score": 29
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "084f651191050c2c",
+      "title": "오늘부터 서울 집 팔고 지방 가면 양도세 최대 5억 감면…매물 늘까",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01479286648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433604?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "전세대출"
+      ],
+      "description": "종합부동산세는 실거주 여부에 따라 세 부담을 차등화하고 투기 목적의 비거주 1주택자에 대해서는 전세대출 신규 취급과 만기 연장을 제한한다. 신규 주택 공급에 상당한 시간이 걸리는 만큼 기존 주택의 매각을...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "전세대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "c785e17c741ec5f4",
+      "title": "[2027년 신년사]이재명 대통령 \"3대 메가 프로젝트 지방 주도 성장 박차...",
+      "source": "jeollailbo.com",
+      "source_domain": "jeollailbo.com",
+      "published_at": "2027-01-01T05:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.jeollailbo.com/news/articleView.html?idxno=821428",
+      "naver_link": "http://www.jeollailbo.com/news/articleView.html?idxno=821428",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "주거·일자리·서민금융으로 대표되는 3대 민생 프로젝트를 국정의 전면에 배치하겠습니다. 전월세 시장 안정... 지난해 처음 선보인 모두의 AI, '모두 아이'를 국민과 함께 키워나가며, 인공지능 주권을 굳건하게...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "de1eaeee9c1386aa",
+      "title": "[신년사] 李대통령 “K자형 성장 극복”…‘민생 역전’ 승부수 띄웠다",
+      "source": "ekn.kr",
+      "source_domain": "ekn.kr",
+      "published_at": "2027-01-01T05:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ekn.kr/web/view.php?key=20261231027010214",
+      "naver_link": "https://www.ekn.kr/web/view.php?key=20261231027010214",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI"
+      ],
+      "description": "주거·일자리·서민금융을 3대 민생 프로젝트로 설정하고 지방 주도 성장과 인공지능(AI) 산업 육성에도 속도를 내겠다고 밝혔다. 이 대통령은 “이제부터 민생 역전의 시간\"이라며 성장과 국민 삶의 동반 상승을 강조했다....",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "65ae3d1cc303667b",
+      "title": "미 달러화, 연간 상승률 11년래 최대…매파 연준 덕",
+      "source": "newspim.com",
+      "source_domain": "newspim.com",
+      "published_at": "2027-01-01T05:08:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.newspim.com/news/view/20270101000043",
+      "naver_link": "https://www.newspim.com/news/view/20270101000043",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융 AI"
+      ],
+      "description": "빡빡해진 금융 여건 사이의 줄다리기가 2027년까지 이어질 것으로 예상한다\"고 말했다. 다만 일부 이코노미스트와 분석가들은 추가 금리 인상이 성장을 해쳐 연준이 방향을 되돌려야 할 수도 있다고 경고한다. AI...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "61cc9d3bed70e9b9",
+      "title": "AI 올라탄 피처폰 강자들…진화된 기술로 새 전성기",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:07:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032002?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714048?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "전 세계 2억 7000만대의 자동차에 블랙베리의 QNX가 탑재됐고, 최근에는 피지컬 AI까지 활용 분야를 넓혀 세계 최대 산업 자동화 기업과 QNX 역사상 역대 최대 규모의 범용 임베디드 계약을 체결했다. ‘노키아 3310’...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "26217f9a030d5809",
+      "title": "저금리·동네 영업점·보안 신화…2026년 은행서 사라진 세 가지",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2027/01/01/20270101031007?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714046?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "금융감독원 대출",
+        "금융소비자",
+        "대출 금리",
+        "은행권 대출"
+      ],
+      "description": "31일 한국은행 경제통계시스템에 따르면 2026년 11월 예금은행이 새로 취급한 가계대출 가운데 연 4% 미만 금리가 적용된 비중은 8.2%에 그쳤다. 2025년 11월만 해도 44.3%에 달했지만 1년 새 5분의 1 수준으로...",
+      "pre_score": 44,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 44,
+        "final_score": 44
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5287603c88ad0c47",
+      "title": "집 살 돈 막히자 집 지을 돈도 말랐다 [뉴스 분석]",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/2027/01/01/20270101031005?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714044?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "대출 규제",
+        "부동산 대출"
+      ],
+      "description": "정부가 ‘닥치고 공급(닥공)’을 외치며 주택 공급에 사활을 걸고 있지만 정작 강력한 가계대출 규제가 공급 확대의 발목을 잡고 있다는 분석이 나온다. 집을 살 사람이 줄어들면 건설업계도 새 아파트를 짓기를 꺼리기...",
+      "pre_score": 43,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "policy_regulation": 11
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "policy_regulation": [
+            {
+              "term": "대출 규제",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 43,
+        "final_score": 43
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "99e2c5799a2e7756",
+      "title": "유럽·아시아 은행권 덮친 연말 사이버 사고…은행 접속 막히고 무단 이...",
+      "source": "ddaily.co.kr",
+      "source_domain": "ddaily.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ddaily.co.kr/page/view/2027010105044956595",
+      "naver_link": "https://n.news.naver.com/mnews/article/138/0002253928?sid=105",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용",
+        "금융 AI",
+        "금융소비자"
+      ],
+      "description": "싱가포르는 12월 초 금융권에 경계 강화를 주문했다. 국가 사이버 위협 경보도 '경계 강화' 단계로 올렸다. 양국 당국은 소비자에게 대체 결제 수단을 준비하라고 권고했다. MAS와 CSA는 페이나우(PayNow), QR결제, 직불...",
+      "pre_score": 34,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 16
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 34,
+        "final_score": 34
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9499f3f34cc0cec7",
+      "title": "새해도 안갯속 증시… 나침반은 ‘넥스트 AI·배당’",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2027/01/01/20270101029003?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714038?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "지금까지는 엔비디아 등 AI 개발에 필요한 장비를 공급하는 기업이 주목받았다면 앞으로는 AI 서비스를 활용해 실제 돈을 버는 기업이 부상할 수 있다는 것이다. 글로벌 투자은행(IB) 모건스탠리는 마이크로소프트와...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "891801843fd83127",
+      "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101023007?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714034?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "행복AI스터디랩은 SK하이닉스 임직원의 자발적인 기부로 마련한 행복나눔기금을 활용해 지역 청소년에게 AI·디지털 교육을 제공하는 사업이다. 2023년 경기 이천시립도서관을 시작으로 이천·안성·여주에 총 5개...",
+      "pre_score": 28,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 28,
+        "final_score": 28
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d14f30e6cc01ad1d",
+      "title": "춤추던 로봇, 새해엔 ‘실용성’ 승부",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714040?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 활용"
+      ],
+      "description": "인공지능(AI) 상용화 경쟁이 본격화한다. 지난해 초 CES에서 춤추고 묘기를 부리는 로봇이 주목받았다면... 기아는 5일 아틀라스를 활용한 물류 시장 진출 전략을 내놓고 이와 별도로 신형 물류 로봇을 공개한다....",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "22e2ce771fa10074",
+      "title": "신임 한국소비자원장 윤영미",
+      "source": "seoul.co.kr",
+      "source_domain": "seoul.co.kr",
+      "published_at": "2027-01-01T05:06:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.seoul.co.kr/news/peoples/2027/01/01/20270101023006?wlog_tag3=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/081/0003714033?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "2018년 녹색소비자연대 전국협의회 공동대표, 한국소비자단체협의회 이사를 거쳐 2023년부터 비영리 소비자단체인 ‘소비자와함께’ 상임대표로 재임 중이다. 앞서 개인정보분쟁조정위, 언론중재위, 금융분쟁조정위...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "edc5ea41cf1c97af",
+      "title": "올해도 서울 집값 '온도 차'…강남은 세제 부담, 강북은 전세난 변수",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:05:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/realestate/general/6404240",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375833?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "대출 규제",
+        "전세대출",
+        "주택담보대출",
+        "주택시장 대출"
+      ],
+      "description": "전세난에 따른 매수 수요가 실제 거래로 이어질지는 대출 여건과 가계의 자금 조달 능력에 달려 있다. 결국 올해 서울 주택시장은 공급 부족에 따른 수급 불안이 지속되는 가운데 강남권은 세제 변화에 따른 매도·매수...",
+      "pre_score": 37,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 37,
+        "final_score": 37
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "cc2d52931c8859b0",
+      "title": "한 총리 “성장의 결실 고루 돌아가도록…올해는 민생 바꾸겠다”[신년...",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:03:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01443206648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433598?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "아울러 빚 부담으로 다시 일어서기 어려운 21만 명에겐 채무조정과 재기를 지원한다. 이와 함께 한 총리는 “올해도 국민의 생명과 안전을 가장 먼저 챙기며 ‘사람 살리는 정부’의 소임을 다하겠다”고 강조했다. 한...",
+      "pre_score": 41,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 8,
+        "raw_score": 41,
+        "final_score": 41
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5d451f2912efe06a",
+      "title": "미국 10년물 국채 금리 5.19%로 급등",
+      "source": "news.kbs.co.kr",
+      "source_domain": "news.kbs.co.kr",
+      "published_at": "2027-01-01T05:03:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753627&ref=A",
+      "naver_link": "https://n.news.naver.com/mnews/article/056/0012324199?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "주택담보대출"
+      ],
+      "description": "미국 국책 담보대출업체 프레디맥은 지난주 미국의 30년 고정 주택담보대출 평균 금리가 7.25%로 집계됐다고 밝혔습니다. 1년 전 6.15%보다 1%포인트 넘게 오른 것으로, 15주 연속 7% 선을 웃돌았습니다. [사진 출처 : AFP...",
+      "pre_score": 26,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 26,
+        "final_score": 26
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6487187fa4187cd5",
+      "title": "5점 만점에 2점…정부 구조개혁 정책 '낙제점'",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:03:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01426806648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433593?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채"
+      ],
+      "description": "재정정책과 통화정책, 산업·성장전략, 부동산·가계부채 관리, 고용·노동정책 등 이번 설문에서 평가한 6개 분야 가운데 가장 낮았다. 평가를 유보한 1명을 제외한 35명 중 13명이 최하점인 1점을, 12명이 2점을 줬다....",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 8,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b1f6de89801cea9d",
+      "title": "전문가 열에 아홉은 \"2027년 기준금리 최소 3.5%까지 오를 것\"",
+      "source": "이데일리",
+      "source_domain": "edaily.co.kr",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01413686648593456&mediaCodeNo=257",
+      "naver_link": "https://n.news.naver.com/mnews/article/018/0006433589?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채",
+        "대출 금리",
+        "연체율",
+        "자영업자 대출",
+        "주택담보대출",
+        "채무조정",
+        "취약차주"
+      ],
+      "description": "변동금리 주택담보대출의 신규 취급 비중은 올해 3월 39.2%에서 9월 65.8%로 뛰었다. 임광규 한은 금융안정국장은 “취약계층은 소득이 상당히 많이 늘어나야만 늘어난 이자 부담을 상쇄할 수 있다”고 했다. 시차도...",
+      "pre_score": 61,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 8,
+        "raw_score": 61,
+        "final_score": 61
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "ea75116a7e8c012b",
+      "title": "[한국경제, NEXT 20] 부동산에 갇힌 돈, 미래 산업으로 흐르게 하라",
+      "source": "ajunews.com",
+      "source_domain": "ajunews.com",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ajunews.com/view/20261221171905140",
+      "naver_link": "https://www.ajunews.com/view/20261221171905140",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "가계대출",
+        "가계부채",
+        "금융위원회 대출",
+        "대출 AI",
+        "주담대",
+        "주택담보대출"
+      ],
+      "description": "가계로서는 대출과 세금 등을 고려해도 투자 수익률이 높은 부동산을 선택할 만한 이유가 있었다. 그러나 가계와 금융회사가 부동산에 집중하는 사이 인공지능(AI)과 반도체, 바이오 등 미래 산업에서는 글로벌 투자...",
+      "pre_score": 38,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 8
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "인공지능",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 38,
+        "final_score": 38
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f214cb15f8eed63d",
+      "title": "한 총리 “올해 민생개선·양극화 완화 집중…‘사람 살리는 정부’ 될...",
+      "source": "news.kbs.co.kr",
+      "source_domain": "news.kbs.co.kr",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753624&ref=A",
+      "naver_link": "https://n.news.naver.com/mnews/article/056/0012324196?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "채무조정"
+      ],
+      "description": "마지막으로 \"서민금융 지원을 확대하겠다\"며 저금리 대출과 보증 지원, 이자 부담 완화, 채무조정과 재기 지원 등을 약속했습니다. 한 총리는 또 \"제가 국무총리로 임명된 뒤 대통령께서 가장 먼저 주신 과제는 데이터를...",
+      "pre_score": 35,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 35,
+        "final_score": 35
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f13d6bcaa6c53205",
+      "title": "[2027 신년사] 한성숙 총리 \"3대 민생 프로젝트에 50조원 투입\"",
+      "source": "ajunews.com",
+      "source_domain": "ajunews.com",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ajunews.com/view/20261231173316358",
+      "naver_link": "https://www.ajunews.com/view/20261231173316358",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "빚을 성실히 갚아온 47만명의 이자 부담을 덜고 과도한 채무로 어려움을 겪는 21만명에게는 채무조정과 재기를 지원한다. 한 총리는 취임 후 이재명 대통령이 자신에게 처음 맡긴 과제가 데이터를 활용해 국민의 생명을...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f94304adc89e3901",
+      "title": "“2027년은 새로운 도약의 원년”…최창호 산림조합중앙회장 신년사",
+      "source": "nongmin.com",
+      "source_domain": "nongmin.com",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.nongmin.com/article/20261229500057",
+      "naver_link": "https://n.news.naver.com/mnews/article/662/0000111824?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "이에 더해 금융소비자 보호와 금융범죄 예방을 위한 선제적인 자금세탁방지 교육, 금융사기 피해 예방 체계 구축 등의 노력으로 금융위원회에서 실시하는 ‘2026년 하반기 제도이행평가’에서 상호금융업권 중앙회 1위를...",
+      "pre_score": 25,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11,
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "금융위원회",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "금융위",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "상호금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 25,
+        "final_score": 25
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "05c11a7d53f33ce8",
+      "title": "이 대통령, 집권 3년차 총력전...균형발전·부동산·통합 '관건'",
+      "source": "ytn.co.kr",
+      "source_domain": "ytn.co.kr",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ytn.co.kr/_ln/0101_202701010502092290",
+      "naver_link": "https://n.news.naver.com/mnews/article/052/0002454698?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 규제"
+      ],
+      "description": "이 대통령은 기존의 강도 높은 대출 규제 기조와 공급 속도전을 이어나가며, 시장 안정에 사활을 걸 전망입니다. 청와대 안팎에선 이르면 올해 하반기, 늦어도 내년 전반기 주택 공급이 본격화하고, 임차인 금융 지원까지...",
+      "pre_score": 17,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "대출 규제",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 17,
+        "final_score": 17
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a5010424da719324",
+      "title": "[한국경제, NEXT 20] 성장 넘어 지속가능한 번영으로…韓 경제 다시 도약...",
+      "source": "ajunews.com",
+      "source_domain": "ajunews.com",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ajunews.com/view/20261221143238325",
+      "naver_link": "https://www.ajunews.com/view/20261221143238325",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채"
+      ],
+      "description": "부동산에 편중된 자산 구조와 가계부채, 노동시장 이중구조 등은 우리 경제의 역동성을 억누르고 있다. 내수와 고용의 한 축을 담당해 온 건설업의 부진이 길어지면서 성장의 온기가 국민 체감경기로 이어지지 못하고...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "b0bb1c32ea071095",
+      "title": "[2027 새해 경제캘린더] '붉은 양'의 해…국내외 주요 일정은?",
+      "source": "ajunews.com",
+      "source_domain": "ajunews.com",
+      "published_at": "2027-01-01T05:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ajunews.com/view/20261221092123223",
+      "naver_link": "https://www.ajunews.com/view/20261221092123223",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계부채"
+      ],
+      "description": "고물가와 고금리는 서민들 삶을 짓눌렀고 부동산 시장 불안과 가계부채 문제도 여전했다. 정미년 새해는 성장의 성과를 경제 곳곳으로 확산하고 지속 가능한 성장 기반을 다져야 하는 해다. 반도체에 이은 새로운...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a9d23f8fefb76542",
+      "title": "[2027 신년사] 국무총리 “주거안정-일자리-서민금융에 50兆 투입”",
+      "source": "biz.chosun.com",
+      "source_domain": "biz.chosun.com",
+      "published_at": "2027-01-01T05:01:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/MWABE7KQGNHOJFOQQG7Y2YNPUQ",
+      "naver_link": "https://n.news.naver.com/mnews/article/366/0001215204?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "그러면서 “성실하게 빚을 갚아 오신 47만명의 이자 부담을 덜어 드리겠다”며 “빚이 무거워 다시 일어서기 어려운 21만명에게는 채무조정과 재기를 지원하겠다”고 했다.",
+      "pre_score": 48,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 15
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 48,
+        "final_score": 48
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "69fa7682676758a6",
+      "title": "[신년사] 한성숙 총리 \"올해는 민생이 실제로 달라지는 해로\"",
+      "source": "imaeil.com",
+      "source_domain": "imaeil.com",
+      "published_at": "2027-01-01T05:01:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.imaeil.com/page/view/2026123115245454768",
+      "naver_link": "https://n.news.naver.com/mnews/article/088/0001048987?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "빚이 무거워 다시 일어서기 어려운 21만 명에게는 채무조정과 재기를 지원하겠습니다. 국민 여러분, 지난해 우리 경제가 성장의 궤도에 올랐다면 올해는 민생이 실제로 달라지는 해로 만들겠습니다. 성장의 결실이 국민...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0ec69a4088d0acfc",
+      "title": "한성숙 총리 신년사 \"올해 민생 달라지는 해로\"…주거·일자리·금융에...",
+      "source": "dailian.co.kr",
+      "source_domain": "dailian.co.kr",
+      "published_at": "2027-01-01T05:01:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.dailian.co.kr/news/view/1734598?sc=Naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/119/0003173072?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "성실하게 빚을 갚아 오신 47만명의 이자 부담을 덜어드리겠다\"며 \"빚이 무거워 다시 일어서기 어려운 21만명에게는 채무조정과 재기를 지원할 것\"이라고 강조했다. 국민의 생명과 안전을 지키기 위한 정책 추진 의지도...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d679f0e5a9236527",
+      "title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/finance/general-finance/6404138",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375824?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "대환대출",
+        "소상공인 대출",
+        "채무조정",
+        "취약차주"
+      ],
+      "description": "이 회장은 \"기업대출이 아니라 기업의 성장을 지원하고 주택대출이 아니라 내 집 마련을 돕는 것이 금융의 역할\"이라며 서민금융상품 금리 인하, 2금융권 고금리 대출의 은행 대환, 일정 수준 초과 이자의 대출원금...",
+      "pre_score": 68,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 8,
+          "ai_issue": 15,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "2금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 7,
+        "raw_score": 68,
+        "final_score": 68
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d87d46b91ec4517c",
+      "title": "연말 고정금리 먼저 낮아져…올해 하반기엔 변동금리도 하락 전망",
+      "source": "g-enews.com",
+      "source_domain": "g-enews.com",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.g-enews.com/view.php?ud=202612301511259390cd0bfacc1c_1",
+      "naver_link": "https://www.g-enews.com/view.php?ud=202612301511259390cd0bfacc1c_1",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "대출 금리",
+        "은행권 대출",
+        "주담대",
+        "주택담보대출"
+      ],
+      "description": "3일 금융권과 금융당국에 따르면 한국은행 기준이 발표한 11월 기준 은행권 가계대출 금리는 연 5.11%로 전월보다 0.09%포인트 상승하며 7개월 연속 오름세를 이어갔다. 반면 고정형 주택담보대출(주담대) 금리는 장기...",
+      "pre_score": 52,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "주담대",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 52,
+        "final_score": 52
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f8109853dc092ed4",
+      "title": "혁신·재정이 이끄는 2027 한국경제 성장…'체감경기 괴리'↑",
+      "source": "financialpost.co.kr",
+      "source_domain": "financialpost.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309946",
+      "naver_link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309946",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "금융소비자",
+        "대출 AI",
+        "대출 금리",
+        "주택담보대출"
+      ],
+      "description": "미국은 30년 만기 주택담보대출 금리가 2025년 말 6.21%에서 2026년 말 7.15%로 올라 2026년 11월 기존주택 판매가 2010년 7월 이후 최저치로 떨어졌고 같은 달 실질임금도 0.7% 줄어 상반기 소비 둔화가 불가피하다....",
+      "pre_score": 44,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 44,
+        "final_score": 44
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "63b9968e0d17f744",
+      "title": "한성숙 국무총리 \"올해는 민생이 실제로 달라지는 해로 만들겠다\"",
+      "source": "safetimes.co.kr",
+      "source_domain": "safetimes.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249143",
+      "naver_link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249143",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "서민금융 분야에서는 \"성실하게 빚을 갚아 오신 47만명의 이자 부담을 덜어 드리겠다\"며 \"소상공인 등 140만명에게 저금리 대출과 보증을 지원하고 빚이 무거워 다시 일어서기 어려운 21만명에게는 채무조정과 재기를...",
+      "pre_score": 41,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 41,
+        "final_score": 41
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "3ed860e86f45f39c",
+      "title": "한 총리 신년사 \"3대 민생 프로젝트에 50조 투입…민생 개선 역량 집중...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/politics/president/6404759",
+      "naver_link": "https://n.news.naver.com/mnews/article/421/0009375827?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "또 채무 부담으로 재기에 어려움을 겪는 21만 명에게 채무조정과 재기를 지원하겠다고 했다. 한 총리는 새해에도 국민의 생명과 안전을 국정의 최우선 과제로 삼겠다고 강조했다. 한 총리는 \"제가 국무총리로 임명된 뒤...",
+      "pre_score": 40,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 7,
+        "raw_score": 40,
+        "final_score": 40
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "775d7926aff4eee3",
+      "title": "[신년사] 韓총리 \"민생 개선과 양극화 완화에 역량 집중\"",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261231123600001?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016530848?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출"
+      ],
+      "description": "서민금융 지원책으로는 \"서민과 소상공인 등 140만명에게 저금리 대출과 보증을 지원하겠다\"고 말했다. 아울러 \"국무총리로 임명된 뒤 대통령께서 가장 먼저 주신 과제는 데이터를 활용해 국민의 생명을 살리는 일이었다...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 10,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0ea5b8481f23b013",
+      "title": "한성숙 신년사 “올해 양극화 완화에 역량 집중…민생이 실제로 달라지...",
+      "source": "khan.co.kr",
+      "source_domain": "khan.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.khan.co.kr/article/202701010500011",
+      "naver_link": "https://n.news.naver.com/mnews/article/032/0003492586?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "한 총리는 “성실하게 빚을 갚아 오신 47만명의 이자 부담을 덜어 드리고, 빚이 무거워 다시 일어서기 어려운 21만명에게는채무조정과 재기를 지원하겠다”고 했다. 한 총리는 “제가 국무총리로 임명된 뒤 대통령께서...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "80a5f1dbb4881350",
+      "title": "[2027 신년사] 韓총리 \"정미년 새해에도 '사람 살리는 정부' 소임 다할 ...",
+      "source": "news.tf.co.kr",
+      "source_domain": "news.tf.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://news.tf.co.kr/read/ptoday/2407880.htm",
+      "naver_link": "https://n.news.naver.com/mnews/article/629/0000567196?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "이어 \"빚이 무거워 다시 일어서기 어려운 21만 명에게는 채무조정과 재기를 지원하겠다\"고 덧붙였다. 한 총리는 \"지난해 우리 경제가 성장의 궤도에 올랐다면 올해는 민생이 실제로 달라지는 해로 만들겠다\"며 \"성장의...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "08e70cf9b06e8220",
+      "title": "[신년사] 한성숙 총리 \"올해 민생 개선과 양극화 완화에 역량 집중\"",
+      "source": "newspim.com",
+      "source_domain": "newspim.com",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.newspim.com/news/view/20261231000728",
+      "naver_link": "https://www.newspim.com/news/view/20261231000728",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "빚이 무거워 다시 일어서기 어려운 21만명에게는 채무조정과 재기를 지원하겠다\"고 했다. 한 총리는 총리 임명 직후 이재명 대통령으로부터 받은 첫 과제 '사람 살리는 정부' 실천 방침도 언급했다. 그는 \"올해도 국민의...",
+      "pre_score": 33,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 24,
+        "source_bonus": 0,
+        "raw_score": 33,
+        "final_score": 33
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "91acf5021b5693a3",
+      "title": "韓총리 \"성장 결실 고루 돌아가도록…민생 실제 달라지는 해로\"[신년사...",
+      "source": "etoday.co.kr",
+      "source_domain": "etoday.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.etoday.co.kr/news/view/2667465",
+      "naver_link": "https://www.etoday.co.kr/news/view/2667465",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "그러면서 \"서민과 소상공인 등 140만명에게 저금리 대출과 보증을 지원하겠다\"며 \"빚이 무거워 다시 일어서기 어려운 21만명에게는 채무조정과 재기를 지원하겠다\"고 했다.",
+      "pre_score": 29,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 29,
+        "final_score": 29
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "dc7368525fe79071",
+      "title": "한 총리 \"민생 개선·양극화 완화에 역량 집중\"",
+      "source": "ytn.co.kr",
+      "source_domain": "ytn.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.ytn.co.kr/_ln/0101_202701010500199453",
+      "naver_link": "https://n.news.naver.com/mnews/article/052/0002454697?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "또, 서민과 소상공인 등 140만 명에게 저금리 대출과 보증을 지원하고, 47만 명에게는 이자 부담을 줄여주는 한편, 빚이 무거운 21만 명에게는 채무조정을 지원한다고 설명했습니다. 한 총리는 지난해 우리 경제가 성장의...",
+      "pre_score": 29,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "이자 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 29,
+        "final_score": 29
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "1aee35501a3ff24e",
+      "title": "한 총리 \"올해는 민생이 실제로 달라지는 해\" 신년사",
+      "source": "imnews.imbc.com",
+      "source_domain": "imnews.imbc.com",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://imnews.imbc.com/news/2027/politics/article/10004487_36911.html",
+      "naver_link": "https://n.news.naver.com/mnews/article/214/0001545682?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "소상공인 대출",
+        "채무조정"
+      ],
+      "description": "서민금융에 대해서는 \"서민과 소상공인 등 140만 명에게 저금리 대출과 보증을 지원하겠다\"며 \"빚이 무거워 다시 일어서기 어려운 21만 명에게는 채무조정과 재기를 지원하겠다\"고 밝혔습니다. 한 총리는 이어 \"올해도...",
+      "pre_score": 29,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9,
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "채무조정",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "서민금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 29,
+        "final_score": 29
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6e7fd658ea876b73",
+      "title": "한 총리 \"민생 개선·양극화 완화 총력…3대 민생 프로젝트에 50조원\"",
+      "source": "yonhapnewstv.co.kr",
+      "source_domain": "yonhapnewstv.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261231153534mqJ",
+      "naver_link": "https://n.news.naver.com/mnews/article/422/0000941715?sid=100",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "AI 대출",
+        "대출 AI",
+        "소상공인 대출"
+      ],
+      "description": "청년 79만명의 취업을 지원하고 어르신과 장애인 등 150만명에게 공공일자리를 제공하는 한편, 서민과 소상공인 등 140만명에게 저금리 대출과 보증을 지원하겠다고 설명했습니다. 국민의 생명과 안전도 최우선 과제로...",
+      "pre_score": 26,
+      "score_detail": {
+        "groups": {
+          "customer_demand": 8
+        },
+        "matched_terms": {
+          "customer_demand": [
+            {
+              "term": "소상공인",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            },
+            {
+              "term": "청년",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 26,
+        "final_score": 26
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "7fda9f68d2c20b38",
+      "title": "브로커리지 호황 이어질까···증권업계, 2027년 실적 방어 전략 주목",
+      "source": "smartbizn.com",
+      "source_domain": "smartbizn.com",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=164032",
+      "naver_link": "https://www.smartbizn.com/news/articleView.html?idxno=164032",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "신용평가"
+      ],
+      "description": "나이스신용평가에 따르면 2026년 1~9월 국내 증권업계 순이익은 10조7000억원으로 전년 동기 7조5000억원을 크게 웃돌았다. 주식 거래가 활발해지면서 수탁수수료가 늘었고, 리테일 부문의 이익 확대가 업계 전반의 실적...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용평가",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "d01ad4a5643176be",
+      "title": "[분양캘린더] 새해 첫 분양시장 '대어' 등판···'디에이치 반포124' 출...",
+      "source": "smartbizn.com",
+      "source_domain": "smartbizn.com",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=164029",
+      "naver_link": "https://www.smartbizn.com/news/articleView.html?idxno=164029",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 규제"
+      ],
+      "description": "고금리와 대출 규제, 높은 분양가 부담에도 강남권 핵심 입지와 주변 시세 대비 가격 경쟁력이 수요자들의 청약 참여를 이끌어낼 수 있을지가 관전 포인트다. 1일 부동산 전문 리서치업체 리얼투데이에 따르면 2027년...",
+      "pre_score": 17,
+      "score_detail": {
+        "groups": {
+          "policy_regulation": 11
+        },
+        "matched_terms": {
+          "policy_regulation": [
+            {
+              "term": "대출 규제",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 17,
+        "final_score": 17
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "5c129d55cad323d5",
+      "title": "[특별기고] 법치는 서민의 소중한 경제적 자산",
+      "source": "lawtimes.co.kr",
+      "source_domain": "lawtimes.co.kr",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231874",
+      "naver_link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231874",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "법치가 확립되면 불확실성을 줄일 수 있으니 기업도 소비자도 더 좋은 의사결정을 할 수 있겠지요. 또 다른... 계약의 이행이 보장되지 않는 사회에서 금융기관은 위험을 반영해 더 많은 담보를 요구하고 금리를...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "fb6bd229e1d8a3b8",
+      "title": "2027 기관·단체 신년사",
+      "source": "lawtimes.co.kr",
+      "source_domain": "lawtimes.co.kr",
+      "published_at": "2027-01-01T04:50:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231944",
+      "naver_link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231944",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "개인회생"
+      ],
+      "description": "전국 8,300여 명의 법무사는 등기, 상속, 민사, 가사, 개인회생·파산 등 다양한 분야에서 국민의 소중한 권익과 재산을 보호하고 법률적 어려움을 해결하는 데 최선을 다하고 있습니다. 새해에도 국민 누구나 양질의...",
+      "pre_score": 15,
+      "score_detail": {
+        "groups": {
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "risk_repayment": [
+            {
+              "term": "개인회생",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 15,
+        "final_score": 15
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9ed02e4295bcdeb1",
+      "title": "[김병주의 미국 부동산②] 김병주, 389억 뉴욕 호화콘도 차남 김재민에...",
+      "source": "the-today.com",
+      "source_domain": "the-today.com",
+      "published_at": "2027-01-01T04:44:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95999",
+      "naver_link": "https://www.the-today.com/news/articleView.html?idxno=95999",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "주택담보대출"
+      ],
+      "description": "김병주 회장은 매입 당일 미국 투자은행 JP모건체이스에서 1814만7000달러의 주택담보대출을 받았다. 전체 매입대금의 약 70%를 금융기관 차입금으로 충당했다. 나머지 777만8000달러는 자기자금으로 마련했다. 원화로...",
+      "pre_score": 20,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 20,
+        "final_score": 20
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "e7c79edc1e00aad6",
+      "title": "\"전셋값 더 뛸 듯\" 2027년 부동산 최대 변수는?… '상저하고' 전망 나왔...",
+      "source": "hankookilbo.com",
+      "source_domain": "hankookilbo.com",
+      "published_at": "2027-01-01T04:31:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.hankookilbo.com/news/article/A2026122814040000934?did=NA",
+      "naver_link": "https://n.news.naver.com/mnews/article/469/0000974908?sid=101",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "전세대출",
+        "주택담보대출"
+      ],
+      "description": "거듭된 금리 인상에 주택담보대출 원리금 상환 부담이 커지고 세제 개편으로 고가 주택의 보유세 부담이 증가하기 때문이다. 양지영 신한프리미어 패스파인더 전문위원은 \"올해 시장의 최대 변수는 금리 인상의...",
+      "pre_score": 41,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "risk_repayment": 9
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "risk_repayment": [
+            {
+              "term": "상환 부담",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 41,
+        "final_score": 41
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "9c32a53a0f756358",
+      "title": "30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상]",
+      "source": "hankookilbo.com",
+      "source_domain": "hankookilbo.com",
+      "published_at": "2027-01-01T04:31:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.hankookilbo.com/news/article/A2026123010380004332?did=NA",
+      "naver_link": "https://n.news.naver.com/mnews/article/469/0000974904?sid=110",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "테슬라와 엔비디아는 제조기업인가, 유통기업인가, 금융기업인가. 세 산업의 경계가 허물어지면서 프라이싱... 소유에서 사용으로의 전환은 소비자 선택도 넓혀준다. 목돈 없이도 필요한 제품을 쓸 수 있고, 제품을...",
+      "pre_score": 21,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 21,
+        "final_score": 21
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "6a019235a8d1f5b7",
+      "title": "[신년특집] \"AI가 직접 일한다\" 금융권 AI 에이전트 도입 속도전…보안...",
+      "source": "getnews.co.kr",
+      "source_domain": "getnews.co.kr",
+      "published_at": "2027-01-01T04:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892664",
+      "naver_link": "https://www.getnews.co.kr/news/articleView.html?idxno=892664",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "신용평가"
+      ],
+      "description": "특히 기업금융 영역에서 신용평가 종합의견 작성 시간을 기존 35.5분에서 약 30초로 단축하는 등 실질적인 업무 생산성 개선 성과를 거뒀다. ■ 망분리 규제 완화로 AI 도입 문턱 낮아져…보안·내부통제는 과제...",
+      "pre_score": 42,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "ai_issue": 22
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "신용평가",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 42,
+        "final_score": 42
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "0b4576952c323ee5",
+      "title": "비트코인 3배 수익 낸 서동주…미국선 부동산, 한국선 주식 투자로 '폭...",
+      "source": "뉴스1",
+      "source_domain": "news1.kr",
+      "published_at": "2027-01-01T04:00:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.news1.kr/entertain/celebrity-topic/6404317",
+      "naver_link": "https://m.entertain.naver.com/article/421/0009375801",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리"
+      ],
+      "description": "방송인 겸 미국 변호사 서동주가 비트코인 투자로 큰 수익을 거둔 뒤 미국 샌프란시스코에 집을 마련했지만 집값 하락과 대출금리 상승이 겹치면서 막대한 손실을 봤다고 고백했다. 30일 유튜브 채널 '인생 1타 언니들...",
+      "pre_score": 13,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 7,
+        "raw_score": 13,
+        "final_score": 13
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "89d959488d877d4e",
+      "title": "이란 공격설·관세에 美국채금리 급등…27년만 연말 최고치 전망",
+      "source": "연합뉴스",
+      "source_domain": "yna.co.kr",
+      "published_at": "2027-01-01T03:46:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20270101005700072?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016530831?sid=104",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "대출 금리",
+        "주택담보대출"
+      ],
+      "description": "미 국채 금리 상승은 주택담보대출 금리 인상과 기업 채권 차환 부담 등으로 이어지며 경제 전반에 부담을 준다. 이날 미 국책 담보 대출업체 프레디맥에 따르면 지난주 미국의 30년 고정 주택대출 평균 금리는 7.25%로...",
+      "pre_score": 36,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "주택담보대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 12,
+        "source_bonus": 10,
+        "raw_score": 36,
+        "final_score": 36
+      },
+      "flags": {
+        "trusted_source": true,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "40412c3a8d6ae00b",
+      "title": "[초점] 美 연준, 금리 올리면서 단기국채 다시 사는 이유",
+      "source": "g-enews.com",
+      "source_domain": "g-enews.com",
+      "published_at": "2027-01-01T03:02:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.g-enews.com/view.php?ud=2027010100345785999a1f309431_1",
+      "naver_link": "https://www.g-enews.com/view.php?ud=2027010100345785999a1f309431_1",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "은행권 대출"
+      ],
+      "description": "연준이 시장에서 국채를 사들이고 대금을 지급하면 은행권 전체의 지급준비금이 늘어난다. 뉴욕... ◇급전 수요 몰리면 채권 담보로 대출 연말처럼 일시적으로 자금 수요가 몰릴 때 연준이 더 효과적이라고 본 수단은...",
+      "pre_score": 14,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 14,
+        "final_score": 14
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "42c0cb532e873732",
+      "title": "[2027 신년기획] 한국경제 4% 성장 도전…반도체 쏠림 심화",
+      "source": "kfenews.co.kr",
+      "source_domain": "kfenews.co.kr",
+      "published_at": "2027-01-01T02:56:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=671091",
+      "naver_link": "https://www.kfenews.co.kr/news/articleView.html?idxno=671091",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "DSR",
+        "가계대출",
+        "금융소비자",
+        "대출 규제",
+        "전세대출"
+      ],
+      "description": "◆ 생산적 금융 확대…가계대출 규제 강화 금융정책은 부동산에 집중된 시중 자금을 기업과 자본시장으로 유도하는 데 초점이 맞춰졌다. 오는 3월에는 생산적금융 개인종합자산관리계좌(ISA)가 신설된다. 국내...",
+      "pre_score": 55,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "policy_regulation": 11
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "policy_regulation": [
+            {
+              "term": "대출 규제",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 55,
+        "final_score": 55
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "f8e08c5ae53b38ff",
+      "title": "월급쟁이부자들, ‘2027 내집마련 기초반’ 수강생 모집",
+      "source": "sports.khan.co.kr",
+      "source_domain": "sports.khan.co.kr",
+      "published_at": "2027-01-01T02:56:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://sports.khan.co.kr/article/202701010255013?pt=nv",
+      "naver_link": "https://n.news.naver.com/mnews/article/144/0001157734?sid=103",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "전세대출"
+      ],
+      "description": "전세 만기와 결혼, 자녀 입학 등으로 내집마련을 고민하는 직장인들이 자신의 소득과 자산에 맞는 현실적인... 1주차에는 감당 가능한 대출 가능 금액과 예산 설정법을 배우고, 이를 바탕으로 현재 집을 매수할지...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a5745645dad181f0",
+      "title": "[인사] BNK금융그룹",
+      "source": "inews24.com",
+      "source_domain": "inews24.com",
+      "published_at": "2027-01-01T02:13:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.inews24.com/view/9994183",
+      "naver_link": "https://n.news.naver.com/mnews/article/031/0001088768?sid=102",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "황인산 △금융소비자보호부 손병환 △기업고객부 최혁준 △김해공항지점 신성 △김해금융센터 문재국 △대신동지점 민원기 △대저동지점 양재영 △대전금융센터 서민석 △두실지점 이창현 △부산국제금융센터지점...",
+      "pre_score": 6,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 6,
+        "final_score": 6
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "39e60e56690b20bc",
+      "title": "리플 연준 마스터 계좌 보류, 2026년 12월 31일 끝날 듯…XRP는 신청 자격...",
+      "source": "wikitree.co.kr",
+      "source_domain": "wikitree.co.kr",
+      "published_at": "2027-01-01T02:10:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.wikitree.co.kr/articles/1188175",
+      "naver_link": "https://www.wikitree.co.kr/articles/1188175",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자",
+        "은행권 대출"
+      ],
+      "description": "전통 금융권 간판 기관들과 나란히 섰지만 연방준비제도(연준)의 결제 서비스에 직접 접근할 수 있는지는... 당시 조나단 굴드 통화감독청장은 “연방 은행 업계의 신규 진입자는 소비자와 은행업계·경제에...",
+      "pre_score": 12,
+      "score_detail": {
+        "groups": {},
+        "matched_terms": {},
+        "keyword_bonus": 12,
+        "source_bonus": 0,
+        "raw_score": 12,
+        "final_score": 12
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "463271539de350a6",
+      "title": "[뉴스이슈&비즈] 청년 신규 채용문 가까스로 지켰다…공공기관 3% 채용 ...",
+      "source": "issuenbiz.com",
+      "source_domain": "issuenbiz.com",
+      "published_at": "2027-01-01T01:30:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83242",
+      "naver_link": "http://www.issuenbiz.com/news/articleView.html?idxno=83242",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "현재 상황이 유지되고 정유사의 공급가격 인하가 주유소 판매가격에 반영되면 소비자 부담이 줄어들... 1968년생인 김 대표는 1993년 농협중앙회에 입사해 상호금융마케팅추진국장과 상호금융기획부장 등을 지냈다....",
+      "pre_score": 29,
+      "score_detail": {
+        "groups": {
+          "industry_strategy": 8,
+          "customer_demand": 15
+        },
+        "matched_terms": {
+          "industry_strategy": [
+            {
+              "term": "상호금융",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "customer_demand": [
+            {
+              "term": "청년",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 29,
+        "final_score": 29
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "3215283de21b84b5",
+      "title": "[글로벌 특징주] 전쟁·해킹·AI 경쟁…월가가 꼽은 2027년 3대 지정학 리...",
+      "source": "newspim.com",
+      "source_domain": "newspim.com",
+      "published_at": "2027-01-01T01:25:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "https://www.newspim.com/news/view/20270101000032",
+      "naver_link": "https://www.newspim.com/news/view/20270101000032",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "금융소비자"
+      ],
+      "description": "브렌트유는 지난해 3월 말 종가 기준 배럴당 118달러까지 치솟았고, 미국 소비자물가 상승률은 5월 4.2%로 3년... 브라이언 제이컵슨 애넥스 웰스 매니지먼트 수석 경제전략가는 쿠바는 교역과 금융 연계가 제한적이어서 그...",
+      "pre_score": 21,
+      "score_detail": {
+        "groups": {
+          "ai_issue": 15
+        },
+        "matched_terms": {
+          "ai_issue": [
+            {
+              "term": "AI",
+              "in_title": true,
+              "in_description": false,
+              "weight": 2.0
+            }
+          ]
+        },
+        "keyword_bonus": 6,
+        "source_bonus": 0,
+        "raw_score": 21,
+        "final_score": 21
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": false,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "fcac4ace8a3175a7",
+      "title": "[2027 금융전망①上] 코리보 중단·KOFR 확산…은행권 금리 체계 바뀐다",
+      "source": "ftoday.co.kr",
+      "source_domain": "ftoday.co.kr",
+      "published_at": "2027-01-01T01:18:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372666",
+      "naver_link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372666",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "금융감독원 대출",
+        "금융소비자",
+        "대출 금리",
+        "신용대출",
+        "은행권 대출"
+      ],
+      "description": "2025년 말 은행권 코리보 연계 대출 가운데 기업대출은 211조8000억원으로 약 90%를 차지했고, 가계대출도 23조8000억원에 이른다. 기존 대출은 계약 만기까지 코리보를 적용하지만, 만기 연장 때는 코픽스·은행채·KOFR 등...",
+      "pre_score": 68,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "industry_strategy": 24
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": true,
+              "in_description": true,
+              "weight": 3.0
+            }
+          ]
+        },
+        "keyword_bonus": 30,
+        "source_bonus": 0,
+        "raw_score": 68,
+        "final_score": 68
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
+    {
+      "id": "a5ff0f4f8a9ffb80",
+      "title": "[2027 금융전망①下] 고금리 시대, 은행 돈 버는 공식 바뀐다",
+      "source": "ftoday.co.kr",
+      "source_domain": "ftoday.co.kr",
+      "published_at": "2027-01-01T01:18:00+09:00",
+      "published_date": "2027-01-01",
+      "collected_at": "2027-01-01T05:38:36+09:00",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372754",
+      "naver_link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372754",
+      "origin": "naver_news_api",
+      "matched_keywords": [
+        "가계대출",
+        "대출 금리",
+        "은행권 대출"
+      ],
+      "description": "◆가계대출 막힌 은행, 기업금융으로 성장 동력 이동 은행권은 올해 기업금융을 중심으로 대출자산을 늘릴 계획이다. 지난해 3분기 말 한 시중은행의 기업대출 잔액은 전년 말보다 5.0% 증가했다. 대기업 대출이 14.7...",
+      "pre_score": 40,
+      "score_detail": {
+        "groups": {
+          "direct_loan": 14,
+          "industry_strategy": 8
+        },
+        "matched_terms": {
+          "direct_loan": [
+            {
+              "term": "가계대출",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ],
+          "industry_strategy": [
+            {
+              "term": "은행권",
+              "in_title": false,
+              "in_description": true,
+              "weight": 1.0
+            }
+          ]
+        },
+        "keyword_bonus": 18,
+        "source_bonus": 0,
+        "raw_score": 40,
+        "final_score": 40
+      },
+      "flags": {
+        "trusted_source": false,
+        "domestic": true,
+        "loan_related": true,
+        "possible_ad": false
+      }
+    },
     {
       "id": "f1b396b2cf655d7d",
       "title": "김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강관리 문턱 ...",
